@@ -1,8 +1,10 @@
 #include <gmime/gmime.h>
 #include <glib-object.h>
+#include <iostream>
 #include <memory>
 #include <string>
 #include <stdexcept>
+#include <string_view>
 
 struct GObjectUnref {
 	template <typename T>
@@ -64,7 +66,44 @@ void importEmail(const std::string file_path) {
 		throw("Failed to parse message");
 	}
 
-	
+	const char *subject = g_mime_message_get_subject(message.get());
+	if(subject) {
+		std::string_view view(subject);
+		std::cout << "Subject: " << view << "\n------------------\n";
+	}
+
+	InternetAddressList *from = g_mime_message_get_from(message.get());
+	if(from) {
+		GCharPtr str {
+			internet_address_list_to_string(from, nullptr, TRUE)
+		};
+		if (str) {
+			std::cout << "Addresses: " << str.get() << "\n----------------\n";
+		} else {
+			std::cout << "Addresses: <failed to format address list>" << "\n----------------\n";
+		}
+	} else {
+		std::cout << "Addresses: <none>" << "\n----------------\n";
+	}
+
+	InternetAddressList *to = g_mime_message_get_all_recipients(message.get());
+	if(to) {
+		GCharPtr str {
+			internet_address_list_to_string(to, nullptr, TRUE)
+		};
+		if (str) {
+			std::cout << "Addresses: " << str.get() << std::endl;
+		} else {
+			std::cout << "Addresses: <failed to format address list>" << "\n----------------\n";
+		}
+	} else {
+		std::cout << "Addresses: <none>" << "\n----------------\n";
+	}
+
+	GMimeObject *body = g_mime_message_get_mime_part(message.get());
+	if (body) {
+		g_mime_object_to_string(body)
+	}
 }
 
 
