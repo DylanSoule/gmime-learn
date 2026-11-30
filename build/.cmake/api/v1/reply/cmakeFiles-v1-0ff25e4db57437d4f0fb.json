@@ -1,0 +1,221 @@
+{
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.1.6/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linux-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.1.6/CMakeCCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.1.6/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linux.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/UnixPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linux-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Linker/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linker/Linux-GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Compiler/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Linker/GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Linker/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linker/Linux-GNU-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/Platform/Linker/Linux-GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/FindPkgConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "/nix/store/m3n8qqvdqp3mbbkj7gx7jky3xdn6cpfz-cmake-4.1.6/share/cmake-4.1/Modules/FindPackageMessage.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "/home/dylans/Projects/gmime-learn/build",
+		"source" : "/home/dylans/Projects/gmime-learn"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

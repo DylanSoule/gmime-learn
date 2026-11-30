@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/dylans/Projects/gmime-learn/build",
+  "command": "/nix/store/1pin5ppvqb4k98yms7xw7xpwb88gilwh-gcc-wrapper-15.3.0/bin/g++ -I/home/dylans/Projects/gmime-learn/src -isystem /nix/store/y7plnmciib4fsq91d9bfcv0p67gh0c2v-gmime-3.2.15-dev/include/gmime-3.0 -isystem /nix/store/ml31vqqa0xqwr7k26030mb7y7q18fl7w-gpgme-2.0.1-dev/include -isystem /nix/store/1jw2n46896jjfsrcmjr54gsp016ck3sf-libgpg-error-1.59-dev/include -isystem /nix/store/zzwaka4cnirddlhmi7p9apd1jynd70w8-glib-2.88.3-dev/include/glib-2.0 -isystem /nix/store/37zwxk2vpby34jj40in6ia1i5566zca9-glib-2.88.3/lib/glib-2.0/include -g -std=c++20 -D_LARGEFILE64_SOURCE -o CMakeFiles/gmime_test.dir/main.cpp.o -c /home/dylans/Projects/gmime-learn/main.cpp",
+  "file": "/home/dylans/Projects/gmime-learn/main.cpp",
+  "output": "/home/dylans/Projects/gmime-learn/build/CMakeFiles/gmime_test.dir/main.cpp.o"
+}
+]

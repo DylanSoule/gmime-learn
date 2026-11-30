@@ -1,0 +1,3 @@
+/home/dylans/Projects/gmime-learn/build/CMakeFiles/gmime_test.dir
+/home/dylans/Projects/gmime-learn/build/CMakeFiles/edit_cache.dir
+/home/dylans/Projects/gmime-learn/build/CMakeFiles/rebuild_cache.dir

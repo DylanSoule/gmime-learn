@@ -1,0 +1,209 @@
+X-Mozilla-Status: 0001
+X-Mozilla-Status2: 00000000
+Return-path: <bounces+511372-5360-dylan.soule=icloud.com@slate-mx.ewu.edu>
+Original-recipient: rfc822;dylan.soule@icloud.com
+Received: from p00-icloudmta-smtpin-us-west-3a-100-percent-20 by p139-mailgateway-smtp-8545b46d4f-qqfbb (mailgateway 2644B172)
+	with SMTP id 0a9cda45-5cf8-4fcd-a99c-e031ff6652bf 
+	for <dylan.soule@icloud.com>; Tue, 17 Nov 2026 19:05:42 GMT
+X-Apple-MoveToFolder: INBOX 
+X-Apple-Action: MOVE_TO_FOLDER/INBOX
+X-Apple-UUID: 0a9cda45-5cf8-4fcd-a99c-e031ff6652bf
+Received: from o9.mx.technolutions.net (o9.mx.technolutions.net [198.37.152.133])
+	by p00-icloudmta-smtpin-us-west-3a-100-percent-20 (Postfix) with ESMTPS id E69C3C0016B
+	for <dylan.soule@icloud.com>; Tue, 17 Nov 2026 19:05:39 +0000 (UTC)
+X-ICL-RepId: 01a1eae6-8ab8-7f0e-8eaf-6f5c1ba0b0a6
+X-ICL-Info: GAtbRVYDBVFFSlVFSgQEUEVZFQJFXlkMEFkVHggNB1tNV1VAVgEDUFtIVURYVVJfFxYTGRtVRUlASFdETwIbV0ZPVlocSVoDG1cVGA1cU18cGgoYDVQYARoUJgQUUUIHWBQeWR1HQ0wQHRNXHlQLBwIMSBIcRRYQFkQCDhRRWEwGFhMbHXBfARkWExNWU1kPVREDGxcNWVtbFB5ZDFVVChsWCgIMWVkMBlcIEgwQRhYHRAlOVl1OTAEcBR8WX1oXARAJGQseWAcBWQITRVVBF1scAgJYXV8GSEUDREgCUFAUQEtPQVIET0FIAkZVCVNVRVRSE00HVQFBSldPHFN2FhAaDhkXXEMWHBYIBFZeUxZL
+X-ICL-Score: 2.333033224220
+Authentication-Results: bimi.icloud.com; bimi=skipped reason="insufficient dmarc"
+X-ARC-Info: policy=fail; arc=none; r1=-20; r2=0
+Authentication-Results: arc.icloud.com; arc=none
+Authentication-Results: dmarc.icloud.com; dmarc=pass header.from=ewu.edu
+X-DMARC-Policy: v=DMARC1; p=quarantine; rua=mailto:dmarc-rua@ewu.edu; ruf=mailto:dmarc-ruf@ewu.edu; fo=1; adkim=r; aspf=r; pct=100; rf=afrf; ri=86400; sp=none
+X-DMARC-Info: pass=pass; dmarc-policy=quarantine; s=r1; d=r1; pdomain=ewu.edu
+Authentication-Results: dkim-verifier.icloud.com; dkim=pass header.d=ewu.edu header.i=@ewu.edu header.b=JFwtms6W
+Received-SPF: pass (spf.icloud.com: domain of bounces+511372-5360-dylan.soule=icloud.com@slate-mx.ewu.edu designates 198.37.152.133 as permitted sender) receiver=spf.icloud.com; client-ip=198.37.152.133; helo=o9.mx.technolutions.net; envelope-from=bounces+511372-5360-dylan.soule=icloud.com@slate-mx.ewu.edu
+Authentication-Results: spf.icloud.com; spf=pass (spf.icloud.com: domain of bounces+511372-5360-dylan.soule=icloud.com@slate-mx.ewu.edu designates 198.37.152.133 as permitted sender) smtp.mailfrom=bounces+511372-5360-dylan.soule=icloud.com@slate-mx.ewu.edu
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ewu.edu;
+	h=content-type:date:from:mime-version:subject:reply-to:list-id:
+	list-unsubscribe:list-unsubscribe-post:to:cc:content-type:date:from:subject:to;
+	s=slt; t=1794942338;
+	bh=0UlBYX+Jptdyahq+KsjBYpoJUKJyip6Dwya+miECQeE=;
+	b=JFwtms6WeDi0RtGPvSoU6UUROEnClwfumbghoV+f+yzr+e++JXfc5qoYJ0R10gP2OPAG
+	WrjK2SKQuIktsi9bB8I8BGH1ZqfXAe93rCvR2oZUIA6gCccuOl3ZpioWKID68lDKxjjw/5
+	dl3DrlzspsBXXeQzcBNHAav7SNkI/eKmHko5ZiSsmdnpd57bMuA2varQPEFD5vPM+tPqN/
+	GfDzB1qHhCUH2/2I9ymT1uTXiGD3owxT/XQ6GeC1bLFtoj7hWWRDXR83thxUBFzHTqGVBo
+	1EFTvYtpPpb+Jg9gKYNbpsuftvlQLhlbc6uFGOuUoW0Qlfip2L7XYKZ4zZ1Dfatw==
+Received: by recvd-69d9dfd5d5-rdqsk with SMTP id recvd-69d9dfd5d5-rdqsk-1-6AFCA582-22
+	2026-11-17 19:05:38.474550304 +0000 UTC m=+1018478.906556739
+Received: from NTExMzcy (unknown)
+	by geopod-ismtpd-90 (SG) with HTTP
+	id ZLZvuxNUSG6gPRswH_xMWg
+	Tue, 17 Nov 2026 19:05:38.461 +0000 (UTC)
+Content-Type: multipart/alternative; boundary=cdce01c4f23c7bd1a7aaa4e9240a77c81185baec7ca00c1ea26b224d962f
+Date: Tue, 17 Nov 2026 19:05:38 +0000 (UTC)
+From: EWU Student Comms <stucomms@ewu.edu>
+Mime-Version: 1.0
+Message-ID: <e302f2a9-89b2-41d1-9e70-4d57cc4318dc@technolutions.net>
+Subject: dropping the bit
+Reply-To: EWU Student Comms <stucomms@ewu.edu>
+Importance: Normal
+List-ID: EWU Student Comms Center
+List-Unsubscribe:
+ <unsubscribe+ewu+e302f2a9-89b2-41d1-9e70-4d57cc4318dc@slate-mx.technolutions.net>,
+ <https://apply.ewu.edu/go?r=optout&mid=e302f2a9-89b2-41d1-9e70-4d57cc4318dc>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-SG-EID: 
+ =?us-ascii?Q?u001=2EnYEfMywu1GsFnPJlY4PgQV8ZiIu4UiECyS5I58H96mJrtG7wp2GiTfpH3?=
+ =?us-ascii?Q?LFmx71hNpgi6soPTFBt4tKlCUy8as7e3mMMfuj9?=
+ =?us-ascii?Q?JOtvVldwKpQT=2FtwBLAkDW4MLYj7IrcCABrP5OUU?=
+ =?us-ascii?Q?kjS3uMdqBAZcdhkg=2Ffx3kKBL8bHz4MSMIMCqTQM?=
+ =?us-ascii?Q?MrVyuApjo5TMVPwmZ7IBpxF4KKwD144jXPnXN9S?=
+ =?us-ascii?Q?lQrJNh5+KxxqLyspw6WJN+WtlflsEELL7fGeWfS?= =?us-ascii?Q?o+vI?=
+X-SG-ID: 
+ =?us-ascii?Q?u001=2ESdBcvi+Evd=2FbQef8eZF3BsnGJcuyIAZvdXT7Va1mBOVm2s4viQaoHqpvN?=
+ =?us-ascii?Q?weWElRENCGhAtAG3umiAjBQbAXQ1nWsPb6jcBOt?=
+ =?us-ascii?Q?JSqO2n6qUA2u26Lm9QBc1eAlmi1UWIAaA+lcqmm?=
+ =?us-ascii?Q?lbdhOJ4ExM8cZeh0UoxA1wGey4gRG3jHh3+B2NQ?=
+ =?us-ascii?Q?Yb7vtc+vh9alOzsWl4SCpIBjSwn8PssrfWV2079?=
+ =?us-ascii?Q?Vsna2Knim=2FIIK428S2RSMclsTEWS49Qmw=2FCSJbE?=
+ =?us-ascii?Q?ORuHw+qA5JcjxOzT5Wshjq6c4w=3D=3D?=
+To: dylan.soule@icloud.com
+X-Entity-ID: u001.vCAXU0U9k1UXvsV6eLSgfQ==
+X-MANTSH: 1TFkXGB0RCllEF25pSGIFU2tiHUFdEQpZTRdkRURPEQpZSRcacRoQGncGHXEbGh4
+ QEhN3BhgaBhoRClleF2xseREKQ04XT3IZWV5dQ296WW1IRl9bbVt6X3lrTGxOGHp+HWIcX2URC
+ lhcFxkEGgQfEgUbGhoEHRoEGxMSBBseEBseGh8aEQpeWRdDZ0FFTBEKTVwXGBwaEQpMWhdpaGV
+ NQV0RCkxGF01rEQpDWhcbExIEGR0EGx8YBBsZGREKQl4XGxEKQkYXY3BjewF5XkEeYGcRCkJHF
+ 2UeGk4dExgdYWEZEQpCXBcbEQpeThcbEQpCSxdiWlN6bGVpEmQSWxEKQkkXYlpTemxlaRJkEls
+ RCkJFF2YeRHkSZB9oaVNjEQpCThdiWlN6bGVpEmQSWxEKQkwXY0h4a2VbTVkBXnkRCkJsF2RfR
+ 38BRxpFHVhgEQpCQBdsR1AfE09rXmdiXxEKQlgXb3l+XR4dE1peGUERClpYFxwRCnBoF2lZGWB
+ LfW5JQXIZEBoRCnBoF3pNTHpuelNoTXxCEBoRCnBoF2lJb3Nfch0SelleEBoRCnBoF2xacF5Cb
+ BJHcEl7EBoRCnBoF21uGnBlZVhQZn1kEBoRCnBoF2JTbWgbHmliE1NvEAceExEKcGgXel5ee1J
+ /G2lYZm8QGhEKcGgXbV5ZXhgdTU9GGnoQGhEKcH8XYHoYaUlHSR1iZ3IQGhEKcF8XZU4FcE9rW
+ hMZZGIQGRoRCnB9F2F5SBhGQAF4H0hnEBoRCnBfF3p4Uk4bR3loWUxnEBkaEQpwfRdgGH9NH1l
+ DBXBGbhAaEQpwfxdjbUtoaVBoX2NAYhAHHxIRCnBfF2xrQE0SYGFIfFxOEAcfExEKcH0XY0VzZ
+ 1NLYWhJWGMQGhEKcH0XemtgWVp8aEZkH1AQGhEKcF8XYGVGeXlTX3MTTlkQBx8bEQpwfRdvYUh
+ MUEdSE05kexAaEQpwbBdgeGlcSBpQThlOYRAZGhEKbX4XGhEKWE0XSxE=
+X-Proofpoint-Spam-Details-Enc: AW1haW4tMjYxMTE3MDA3NSBTYWx0ZWRfX3LsS4acvh8NC
+ dyghDfQE+QyyOEQhiJGEskka9nJzaEFCArH3HqdqNBri8yZzGiGATp5pzYRUpGoUqimsHoL3dtw
+ GCRSLYfOo27uRrXjVckJs9fJAFtmR+8aLgz/vZriB5m/1x68zjtzWqHjIxfOX5govAGBDditzAU
+ z0rGia1pfzRtU6UqPY3HS4P0EIwykieLT+U1Wo9LXIQsEAyozOJku4lt5zwsHIsRL+HKuuaNBmt
+ pt6hu1K5LyYjYQ+yRx57GpjyBH8fnlkPEW7dP7D/K7HbPRnRALoJyS0qcXS/Btj/Ty20KKQNHdj
+ 7wIk1S57f+mx/d9WRbt6VgAtNrLirwAdZEuWgbWKIjmnSqPOD+RjgpLJgqOWFRxTNMrI/DZBLA+
+ pAWiwawZ5UoFKLT0dHUJw8jyIehJqBdVoTZro3pU3pikhWix0uByYeTVq5rn1GAhm6+bDNUM
+X-Proofpoint-ORIG-GUID: eX3stwiEPsGbluqGqPuSAfFd2PT7H6uO
+X-Proofpoint-GUID: eX3stwiEPsGbluqGqPuSAfFd2PT7H6uO
+X-Authority-Info: v=2.4 cv=IKQPywvG c=1 sm=1 tr=0 ts=6afca584 b=1
+ cx=c_apl:c_pps a=K4co8LJQ5+UmAUHy5Pa6Kw==:117 a=K4co8LJQ5+UmAUHy5Pa6Kw==:17
+ a=zJRp6_cAMcgA:10 a=x7bEGLp0ZPQA:10 a=QqjfenuXAqkA:10 a=nvc1KHFDAAAA:8
+ a=v3ZZPjhaAAAA:8 a=Yy2z0laG_TKR-lV3AkgA:9 a=CjuIK1q_8ugA:10 a=eznwe3p9AAAA:8
+ a=J-VRtpHcVWMwIbaWJNoA:9 a=IAjVWuSDqgdmzKEiNy72DKC5FtE=:19
+ a=UvTDdqx5WCRSWHEj:21 a=_W_S_7VecoQA:10 a=Ru97nHiPDtp4odn3vKgu:22
+ a=4yEiZPAm1W_BkBmunYgo:22 a=bCQVAZRgN42sp9vbuhSR:22 cc=prm
+X-JNJ: AAAAAAAB9cig9iyYj8jgNQEV16su7Ea6afz5ZiX3lPIlSoc25VDtzFKlx8cx40EqHJ+TqA
+ 2oK/9FjO3PltZ8WIvREZeyw25ZVJu1PkUAAaIf8aiiI1ajg6sWwk3JKHPKjGY4K4UiqyIW
+ CdhCWzuICu+y005MNWn2cNAtku+ZMSiNVB0ywuKfE/feZzqLodrWbVSPlgyHnOkLmEGS8V
+ cIs1+eFzG4FDczDeRwnV2XGOeyOxfEX5EBpjfQXPMo8NE992aq7H9MVxbtjBWZujRktGwE
+ cRXvudTm7/sTGbtmj6+tTZerIjJ2kJDawRq9h22/11faCMtqFcc4VK5brZiDmerhH+QMmZ
+ N1LnyABsTfU0+lutI4QirugAnc/9chgzj4IU0fzCbNPQoNyh44BrWUj7GVUBjhlliOXTL0
+ hauSrwAPqBZTLZjzFi1juA4iGoTqktp0PGCiKuTNKeUuVggeOP7cb3TQAE8VhoaxplYE9y
+ 6+UspwJOtkKeLWhDFT+MA43cmxVT/d2aBtuHIgZI4TB79JM6myfyUtDq0hqmfw1wp0xytJ
+ F7RVYiq6aa8019K10KjAvLUuWtLH8D8QMgv2t1MlObEXxBYDFVp6lvpM7FCCusaAgdj/TV
+ wQ0M3/XHhQLr2M3yd/7YnwrnvNyl7zZoidfV/6mNE5UiyybkNr7f69rygFEUUvQk7ZAUkI
+ gu3wQReqaaZLP9ASyLouYDRBNXqTbKgVVIZoBGudN6Y8kGhg34l11Qq40SwZ85rZKskdG3
+ RJ5AaTa6aoRHkMvBC/Qs1M4JkM+pvlHsqmVVY09weBgiGNrVoHKVGzly9zQ4Vi8MU+AVFj
+ l6JEtPEV+Wl1lOw17vOf8bvrRwunOkxKbgVasc252Rn+DAB+pfjXTjuIWq27szXyERdwhV
+ xJQGQr5gDi9wJnp5KZdSC5Yzjg50Ja/vwaug5nkD78wlJPQrN/FBea7glIoBM/WKIl7Mla
+ yTZxjq6DJsY6bycUB+E8NRH7Or1vMI50BKkCdEjxCnfxh01gseEJ0LKo4YbdWUx1PXgWXV
+ dwm/hovVJBapAQPfR0iRVs7VQOf8C7EkgtNrHMSRJsf/1HopkmseupOrJZmQjCBrnCDXfK
+ z0PuPnbbRNyNaFg=
+
+--cdce01c4f23c7bd1a7aaa4e9240a77c81185baec7ca00c1ea26b224d962f
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset=us-ascii
+Mime-Version: 1.0
+
+every so often we like to change it up and be honest and helpful about what=
+ we're doing, this is one of those times=20
+
+      Hey Dylan,   =20
+
+      We started this list because we remember how stressful choosing a col=
+lege is and how annoying the brochures, fairs, and emails could be. We want=
+ed a place where we could be honest and not so serious about college life. =
+But it only works if people are actually here to read it.    =20
+
+      No pressure, but if you want to be part of what we're trying to build=
+ here, we'd really appreciate your support. =20
+          =20
+
+Join the email list <https://www.ewu.edu/join-the-ewu-email-list-thats-actu=
+ally-fun?person=3D17eddd35-9af3-42ea-961a-66afc1aa98e8&utm_campaign=3Dscc&u=
+tm_medium=3Demail&utm_source=3Dadmissions>
+
+- The EWU Student Comms Team
+          =20
+
+
+
+
+This email was sent to dylan.soule@icloud.com by EWU Student Comms.
+Unsubscribe from EWU Student Comms Center. <https://apply.ewu.edu/go?r=3Dop=
+tout&mid=3De302f2a9-89b2-41d1-9e70-4d57cc4318dc&utm_campaign=3Dscc&utm_medi=
+um=3Demail&utm_source=3Dadmissions>
+--cdce01c4f23c7bd1a7aaa4e9240a77c81185baec7ca00c1ea26b224d962f
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset=us-ascii
+Mime-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta content=3D"text/html; charset=3Dutf-8" http-equiv=3D"content-type" />
+<base target=3D"_blank" />
+<style>body { font-family: Times New Roman, Times, serif; font-size: 12pt; =
+} a, a:link, a:visited { color: blue; } a:active, a:hover { color: red; } p=
+re { white-space: pre-wrap; }</style>
+</head>
+<body>
+<div style=3D"display: none; font-size: 1px; color: #333333; line-height: 1=
+px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden;">every s=
+o often we like to change it up and be honest and helpful about what we're =
+doing, this is one of those times  </div><p>
+      Hey Dylan,
+    </p><p>
+      We started this list because we remember how stressful choosing a col=
+lege is and how annoying the brochures, fairs, and emails could be. We want=
+ed a place where we could be honest and not so serious about college life. =
+But it only works if people are actually here to read it.&nbsp;
+    </p><p>
+      No pressure, but if you want to be part of what we're trying to build=
+ here, we'd really appreciate your support.&nbsp;&nbsp;<br />
+      &nbsp;
+    </p><p><a href=3D"https://mx.technolutions.net/ss/c/u001.jxaZRujEt1lhE0=
+WEp4QewFIR8cijIl_yceAItorbkQfbFL3Q7ET_ZOCAg1XU-Ay9olrI2YyHQU3E1SdP66JUxkuLX=
+I7WxnGeOVR0VyPCenQGS3LLBg2QYXU_FtUwiobTX9BkgEpU7cloh2Zdtdy49ejPyqaDGtZw_Ebs=
+h1PVCOJ3Iaxo6CfacSpxSr7aEslqloz6Z5gDy_OcR_y61Lp6vDnUjxYlGFAbZK7rGX0Hed4/4vt=
+/e2YCXJmsQaireojsex1zHw/h0/h001.WHTB-W_NBlcX-C_oZcnVtm8Zcb92RiA8TFMqahjv31c=
+" title=3D"https://www.ewu.edu/join-the-ewu-email-list-thats-actually-fun?p=
+erson=3D17eddd35-9af3-42ea-961a-66afc1aa98e8" target=3D"_blank">Join the em=
+ail list</a></p><p><strong>- The EWU Student Comms Team</strong><br />
+      &nbsp;
+    </p><p></p><div class=3D"deliver_unsubscribe" style=3D"opacity: 0.75; c=
+lear: both; color: #333333; font-family: Arial, Helvetica, sans-serif; font=
+-size: 11px; margin: 25px auto; width: auto; max-width: 600px; background-c=
+olor: #fafafa; text-align: center; padding: 5px;">This email was sent to dy=
+lan.soule@icloud.com by EWU Student Comms.<br /><a href=3D"https://mx.techn=
+olutions.net/ss/c/u001.cpQnkll3XXHbQrBNB1xm0O1G5jmHyXQ2C-9Ls_7tzgGJ54JQ_Xv5=
+VnnBv4lMk1nTTUzo_Z1nh_V-6mfgOjb17gLrM4yvFE9QDddvE9ofeDRhpK-O9mKLzIpf0GY-n79=
+LF_3Th2JMnwl6t_oro5maPO7cysJubL20m6i-cLEtFXDqBJDXLqLIMTNxS-DXn2dn/4vt/e2YCX=
+JmsQaireojsex1zHw/h1/h001.ufvP8Z4TuqJEXOhMJSfd8tCYiOXYG2mUJ5Rx7Epzdh8">Unsu=
+bscribe</a> from EWU Student Comms Center.</div>
+<img src=3D"https://mx.technolutions.net/ss/o/u001.l7ggKG0fqQ6Gg4_ean_HcQ/4=
+vt/e2YCXJmsQaireojsex1zHw/ho.gif" alt=3D"" width=3D"1" height=3D"1" border=
+=3D"0" style=3D"height:1px !important;width:1px !important;border-width:0 !=
+important;margin-top:0 !important;margin-bottom:0 !important;margin-right:0=
+ !important;margin-left:0 !important;padding-top:0 !important;padding-botto=
+m:0 !important;padding-right:0 !important;padding-left:0 !important;"/></bo=
+dy>
+</html>
+--cdce01c4f23c7bd1a7aaa4e9240a77c81185baec7ca00c1ea26b224d962f--
