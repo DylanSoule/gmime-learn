@@ -29,6 +29,18 @@ struct GFree{
 using GCharPtr = std::unique_ptr<char, GFree>;
 
 
+struct PartIterDeleter
+{
+    void operator()(GMimePartIter* iter) const noexcept
+    {
+        g_mime_part_iter_free(iter);
+    }
+};
+
+using PartIterPtr =
+    std::unique_ptr<GMimePartIter, PartIterDeleter>;
+
+
 class GMimeRuntime {
 public:
     GMimeRuntime() {
@@ -49,11 +61,15 @@ void traverseTree(GMimeObject *obj, int depth = 0) {
 		return;
 	}
 
-	std::string indent(depth*2,' ');
+	PartIterPtr iter {
+		g_mime_part_iter_new(obj)
+	};
 
-	GMimeContentType *type = g_mime_object_get_content_type(obj)
+	if (!iter) {
+		throw("Could not init iterator");
+	}
 
-	if GMIME_IS_MULTIPART(obj) {
+	while (g_mime_part_iter_is_valid(iter.get())) {
 		
 	}
 }
