@@ -44,8 +44,18 @@ public:
 };
 
 
-void traverseTree(GMimeObject *body) {
-	;
+void traverseTree(GMimeObject *obj, int depth = 0) {
+	if (!obj) {
+		return;
+	}
+
+	std::string indent(depth*2,' ');
+
+	GMimeContentType *type = g_mime_object_get_content_type(obj)
+
+	if GMIME_IS_MULTIPART(obj) {
+		
+	}
 }
 
 
