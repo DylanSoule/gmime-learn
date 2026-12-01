@@ -44,6 +44,12 @@ public:
 };
 
 
+void traverseTree(GMimeObject *body) {
+	;
+}
+
+
+
 void importEmail(const std::string file_path) {
 	GObjectPtr<GMimeStream> stream {
 		g_mime_stream_file_open(file_path.c_str(), "r", nullptr)
@@ -102,7 +108,12 @@ void importEmail(const std::string file_path) {
 
 	GMimeObject *body = g_mime_message_get_mime_part(message.get());
 	if (body) {
-		g_mime_object_to_string(body)
+		GCharPtr str{
+			g_mime_object_to_string(body, nullptr)
+		};
+		if (str) {
+			std::cout << "Body: " << str.get() << "\n----------------\n";
+		}
 	}
 }
 
