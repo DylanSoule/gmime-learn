@@ -1,0 +1,1442 @@
+X-Mozilla-Status: 0001
+X-Mozilla-Status2: 00000000
+Return-path: <msprvs1=20796XYbWZ5dW=bounces-151217@h.redrocksonline.com>
+Original-recipient: rfc822;dylan.soule@icloud.com
+Received: from p00-icloudmta-smtpin-us-west-1a-100-percent-23 by p139-mailgateway-smtp-64f49496fb-l9qg6 (mailgateway 2644B172)
+	with SMTP id da24e962-8818-41dd-9423-01e300fe720e 
+	for <dylan.soule@icloud.com>; Wed, 2 Dec 2026 20:54:22 GMT
+X-Apple-MoveToFolder: INBOX 
+X-Apple-Action: MOVE_TO_FOLDER/INBOX
+X-Apple-UUID: da24e962-8818-41dd-9423-01e300fe720e
+Received: from mta-70-151-210.sparkpostmail.com (mta-70-151-210.sparkpostmail.com [156.70.151.210])
+	by p00-icloudmta-smtpin-us-west-1a-100-percent-23 (Postfix) with ESMTPS id A738518000C2
+	for <dylan.soule@icloud.com>; Wed, 02 Dec 2026 20:54:20 +0000 (UTC)
+X-ICL-RepId: 01a23889-6e06-7f00-a61f-f12b90cd1d64
+X-ICL-Info: GAtbRVYDBVFFSlVHSgQEUUVZFQJFXlkMEFkVHggNB1dDV1FHVgEDU1tLV0dYVVJfGAoWBQ5DB19HSVFOTmhvACIjUxMvDVQNABcFEgsdB1dES1dAOFgYEBAdFBgbW0UNGxUPGR0eVQ0YWQATRVgYEBAdFBgbW0UNGxUPGR0eVQ0YWRQURVRPDhQXSAQXRVoHNRAFGxdFUkwWFgtXEFVaDUgUEhZVBwZPRExXWkoBBkwGCQcFE0BZEQEUBx4UHlUNGFkWAwoNWxYUVFFHVQEDU1hLV0dWQ0YDBxIWGAtEWwMcFUgUF10WBhFEDlkKVVIQGhoNBBdeWgsbHEgUF10WDxwdW0tKARghNFdUT0oAAExCTlNPSAF0VDUQS0cbAQFSTU9QFEEBVABFSFJBVl1CA0QPFBILRBgREVcWBRweRRIUCw0HF0NCXA==
+X-ICL-Score: 2.333033024230
+Authentication-Results: bimi.icloud.com; bimi=skipped reason="insufficient dmarc"
+X-ARC-Info: policy=fail; arc=none; r1=-20; r2=0
+Authentication-Results: arc.icloud.com; arc=none
+Authentication-Results: dmarc.icloud.com; dmarc=pass header.from=h.redrocksonline.com
+X-DMARC-Policy: v=DMARC1; p=none; adkim=s; aspf=s
+X-DMARC-Info: pass=pass; dmarc-policy=none; s=s1; d=s1; pdomain=h.redrocksonline.com
+Authentication-Results: dkim-verifier.icloud.com; dkim=pass header.d=h.redrocksonline.com header.i=@h.redrocksonline.com header.b=PZUl++xr
+Received-SPF: pass (spf.icloud.com: domain of msprvs1=20796XYbWZ5dW=bounces-151217@h.redrocksonline.com designates 156.70.151.210 as permitted sender) receiver=spf.icloud.com; client-ip=156.70.151.210; helo=mta-70-151-210.sparkpostmail.com; envelope-from=msprvs1=20796XYbWZ5dW=bounces-151217@h.redrocksonline.com
+Authentication-Results: spf.icloud.com; spf=pass (spf.icloud.com: domain of msprvs1=20796XYbWZ5dW=bounces-151217@h.redrocksonline.com designates 156.70.151.210 as permitted sender) smtp.mailfrom=msprvs1=20796XYbWZ5dW=bounces-151217@h.redrocksonline.com
+X-MSFBL: EAEHrvtAa8Z0Z4VU1Dm7OFYpT9qFs3ZGywFW+LxB+i8=|eyJtZXNzYWdlX2lkIjo
+	iNmIxMDc3ODUxMDZiNDZmYjJjMTIiLCJyIjoiZHlsYW4uc291bGVAaWNsb3VkLmN
+	vbSIsInN1YmFjY291bnRfaWQiOiIwIiwiY3VzdG9tZXJfaWQiOiIxNTEyMTciLCJ
+	0ZW5hbnRfaWQiOiJzcGMifQ==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=h.redrocksonline.com; s=scph0421; t=1796244855;
+	i=@h.redrocksonline.com;
+	bh=Cry6nWqw4h3i8cM9Yb8DsVKjOsfv/29sgdJmARxmWwU=;
+	h=To:Message-ID:Date:Content-Type:Subject:From:List-Unsubscribe:
+	 List-Unsubscribe-Post:From:To:Cc:Subject:Feedback-Id;
+	b=PZUl++xrPnKOfDCbZwXCkTBO4tXybXbyZKTdRiZ2ZO6PL3jAWX94aRbJeQxY0JWvo
+	 AzEeFJ5DTQqX17WwdNtCTQwXCpbLqOH7meEck1bgo0KoWsN1Hrvw8jNIgaeQX6v+Pi
+	 XNTRel01J5yBt76RlQbnC9QyRADrhXY9OQJNcvZU=
+Received: from [10.90.24.220] ([10.90.24.220])
+	by i-0c170866c91bb0146.mta1vrest.sd.prd.sparkpost (ecelerity 5.3.0.76670 r(msys-ecelerity:tags/5.3.0.46)) with REST
+	id 21/CA-28206-775801B6; Wed, 02 Dec 2026 20:54:15 +0000
+To: "Dylan Soule" <dylan.soule@icloud.com>
+Message-ID: <21.CA.28206.775801B6@i-0c170866c91bb0146.mta1vrest.sd.prd.sparkpost>
+Date: Wed, 02 Dec 2026 20:54:13 +0000
+Content-Type: multipart/alternative; boundary="_----OaL3OTF1UoK2CLOsEIqgvQ===_92/8A-28206-575801B6"
+MIME-Version: 1.0
+Reply-To: noreply@redrocksonline.com
+List-Id: <hive-128270>
+Subject: =?utf-8?B?SnVzdCBBbm5vdW5jZWQ6IE5lbGx5ICYgQXNoYW50aSwgSmFja3Nv?=
+	=?utf-8?B?biBCcm93bmUsIEhlcm1hbm9zIEd1dGnDqXJyZXosIGFuZCBtb3JlLi4u?=
+From: "Red Rocks Amphitheatre" <noreply@h.redrocksonline.com>
+List-Unsubscribe: <mailto:unsubscribe@unsub.spmta.com?subject=unsubscribe%3AbpUc8ZWV2_UBaY0ImXCOnYjUsg8SUcroAO7pd3j_cQM~%7CeyAicmNwdF90byI6ICJkeWxhbi5zb3VsZUBpY2xvdWQuY29tIiwgImxpc3RfaWQiOiAiaGl2ZS0xMjgyNzAiLCAidGVuYW50X2lkIjogInNwYyIsICJjdXN0b21lcl9pZCI6ICIxNTEyMTciLCAic3ViYWNjb3VudF9pZCI6ICIwIiwgIm1lc3NhZ2VfaWQiOiAiNmIxMDc3ODUxMDZiNDZmYjJjMTIiIH0~>,<https://unsubscribe.spmta.com/u/rZoHTfMMOY0Op3uWHyCuNw~~/AAJOsRA~/mizXlE4_drTkJmsrHXZnw5_OxVt3CQV5DsO1RIA83pPm2R-NTXMdmA_LlqGSPaTHaUwcCDruIBKTJ6FSpM1zZA~~>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+X-MANTSH: 1TFkXGxsaGREKWUQXbUxZaHxpZm9jRl8RCllNF2JLRxEKX1kXGBIfEQpfTRdkRUR
+ PEQpZSRcacRoQGncGHhlxGxkSEB8bdwYYGgYaEQpZXhdsbHkRCkNOFx9zThx5S2lhH19PRBtCe
+ XUaS05ASEhGfWVPGnlSSFJoEQpYXBcZBBoEHxIFGxoaBBIYBB4YBBgSEBseGh8aEQpeWRdDeEN
+ FcxEKTVwXHhocEQpMWhdaZXNBXREKTEYXY01rEQpDWhcbHxwEHRoEGx8bBBgbGhEKQl4XGxEKW
+ UUXGREKRUkXGxEKRWYXGxEKQkYXbkF+ZB8SW3AebXgRCkJHF2JaQGV9U10YcxJkEQpCXBcbEQp
+ CSxd6Uh5leEtIeG8eRREKQkkXZFNYa1BITElfSG8RCkJFF2NDTURbU2FGUBJyEQpCThdkU1hrU
+ EhMSV9IbxEKQkwXa1BFbmUZQH18SRMRCkJsF2RcemVPY2lLR0VZEQpCQBdvb1BIGW9kRH1uXBE
+ KQlgXb3l+XR4dE1peGUERClpYFxsRCnBnF25dWmIBRmZmGxtnEAcZGhEKcGgXYEVcXmUFexMba
+ QEQBxsSEQpwaBdiQF9ta3tTG2MdSRAHGRoRCnBoF3pfc0Zvbh95WhwYEAcSGxEKcGgXbl1vTGg
+ eQV58eFgQBx0SEQpwaBdkGHtgQhtiTnlhThAHGRoRCnBoF28faRNCE3tvcn5tEBoRCnBoF24Zc
+ msFGV5ATEwZEAceEhEKcGgXZVhrc0lYQlByZmgQBx4SEQpwfxdraGVSHU5+E297exAHGRoRCnB
+ fF2gTZhxdZk1QfWB4EBoRCnB9F2YSWmhLZ3Jma24TEBoRCnB9F2huTmt+aXxyBUABEBoRCnB9F
+ 2huTmt+aXxyBUABEBoRCnB9F2huTmt+aXxyBUABEBoRCnB9F2hLRH5gGxh9cxtpEBoRCnB9F2h
+ LRH5gGxh9cxtpEBoRCnB9F2hLRH5gGxh9cxtpEBoRCnB9F2leQQVkXUh9H1hDEBoRCnB9F2leQ
+ QVkXUh9H1hDEBoRCnB9F2leQQVkXUh9H1hDEBoRCnB9F2tkTh9NUn94GEVgEBoRCnB9F2tkTh9
+ NUn94GEVgEBoRCnB9F2tkTh9NUn94GEVgEBoRCnB9F2VoYVpHbk1uYEteEBoRCnB9F2VoYVpHb
+ k1uYEteEBoRCnB9F2VoYVpHbk1uYEteEBoRCnB9F21EUn1uSBhpXUIbEBoRCnB9F21EUn1uSBh
+ pXUIbEBoRCnB9F21EUn1uSBhpXUIbEBoRCnB9F2JwcF9iWXBnBXxJEBoRCnB9F2JwcF9iWXBnB
+ XxJEBoRCnB9F2JwcF9iWXBnBXxJEBoRCnB9F2dybkFSGGx4YWRLEBoRCnB9F2dybkFSGGx4YWR
+ LEBoRCnB9F2RzG2FBXkJdWB5kEBoRCnB9F2RzG2FBXkJdWB5kEBoRCnB9F2YSWmhLZ3Jma24TE
+ BoRCnB9F2NZXFJTYUFnZGhJEBoRCnB9F2tjfExiZF1yf3B5EBoRCnB9F2ddU2YSGHtFHFJQEBo
+ RCnB9F2hPX05NHF9ZRXBcEBoRCnB9F2Zia3JJZm4BTh1fEBoRCnB9F2JCYBJDXnxAUGNuEBoRC
+ nB9F2ABAR5ienkFRmFBEBoRCnBfF2NCbQVmXhlaXWliEBoRCnB9F29eZmtcWmVDHk1AEBoRCnB
+ fF21heWN6fFpSRXBnEBoRCnB9F2JaTEtOR0seBU1BEBoRCnB/F2RMGUgdGWhNQkdsEAcTHBEKc
+ F8XYwUSbkhCTBtMf10QBxMTEQpwfRdkQ2VERF5YZW1tXhAHHhIRCnBfF29Ta1t+GUUSWl9MEBo
+ RCnB9F3p8RFhLWnBjT0V6EBoRCnBfF20ecGAbZmBMflNCEAcZGhEKcH0XYRtiG1t8G0hhGGQQB
+ xkaEQpwXxdlUkZnHXJwXBpLehAaEQpwbBdmTnlYHW56X19fQxAHGRoRCnBMF2Ftf3BZQHgYYF5
+ zEBoRCm1+FxoRClhNF0sR
+X-Proofpoint-Spam-Details-Enc: AW1haW4tMjYxMjAyMDA4MyBTYWx0ZWRfX4M3N0M22aIDQ
+ X3dN5KfW1bbW7f6QpeEJZDkmWVtzUjAUVfvsYwp58WSAp8o6nc5YMqGSzd97GlAGBchCEwVgGsK
+ 9/erH4oawvHQrDuNbHknOWcJ2bZKQE4NqY/cWozpatstVvPAHFNxBfEI1XR5OrbrSIT93BFnNRa
+ d6ZdAdKySZ0DK+YgO3Lr7sroL/rPA2gQ0hDcgw6ZmxdRo28Y+AQ020njmdUpgLT5m5q/PFZSxXH
+ peiysw+1c70MPdWjXBy6bP149V3fgD9CUjQWmlBpuAf8N+Kzo/RFpTR/1zVBByN/aSYiPMhls41
+ M4o9cHRDxyfMQM/1OpXCqgY2zq3v0amzbG2shjQOORocDaddXKN4Q9j31HT74EDuqJ+RxG1engR
+ +wGJVrCrFn1ns/0rfM54lpu6Fm/v9uHJ5dfWEBjfHM7/MmY5kfZGC7Aes102WsOzHkyPL5oV
+X-Proofpoint-Spam-Info: AW1haW4tMjYxMjAyMDA4MyBTYWx0ZWRfX0KZpYOH6D6pv
+ 8sT+DKT6JodN3UT1LQ9fSGYTEbUCLdsJQ2nYMphfqvvsGGc01/U57Q5ByawYCDyI/ShOduS4kNM
+ b1b0+YO+k5D4u7QCwZYYTKIXFDHq23I=
+X-Authority-Info: v=2.4 cv=DZWCOftW c=1 sm=1 tr=0 ts=6b10857d b=1
+ cx=c_apl:c_pps a=KFoY7tigrUTLS8wd3HvSPA==:117 a=KFoY7tigrUTLS8wd3HvSPA==:17
+ a=KGjhK52YXX0A:10 a=pUM-KoujPXoA:10 a=5KLPUuaC_9wA:10 a=bpjjEXLfspwA:10
+ a=g8TUdU_LZmEA:10 a=xbS0wF_kCXLam2lMSQhB:22 a=g3cvN1VczApjetjET-mF:22
+ a=jyK8cNa8AAAA:8 a=4lPGnu3fAAAA:8 a=eOfS6ZvCAAAA:8 a=1y1iTXoAAAAA:8
+ a=BkpHzsgbAAAA:8 a=JqEG_dyiAAAA:8 a=3j4BkbkPAAAA:8 a=vnREMb7VAAAA:8
+ a=WgwJIo3SAAAA:8 a=svKqqNJeAAAA:8 a=8fjndcv4AAAA:8 a=E7w9n5G1jZtkSHUPehkA:9
+ a=QEXdDO2ut3YA:10 a=zUsbkAisAAAA:8 a=SSmOFEACAAAA:8 a=2yfCeneEdiHwwsaPxIMA:9
+ a=eGnjGH3uu4gBA6pp:21 a=gKO2Hq4RSVkA:10 a=frz4AuCg-hUA:10 a=_W_S_7VecoQA:10
+ a=Ru97nHiPDtp4odn3vKgu:22 a=elUf1PUxhOUN5qGi9TsO:22 a=S9gtM5pRaFrU4CWbkaz1:22
+ a=3Hjk8LVuA5iOfGMy5MBe:22 a=JSd5Ripe1HaPtprUelpH:22 a=NWwaRGmcn3LavcryR7eA:22
+ a=TvOWQ8_m-bCYhYOW48MQ:22 cc=prm
+X-Proofpoint-ORIG-GUID: 5Yd6SaCK5uen1hS_0adjbblWOe0SxbxB
+X-Proofpoint-GUID: 5Yd6SaCK5uen1hS_0adjbblWOe0SxbxB
+X-JNJ: AAAAAAABelzqwcLieDYKZgB9pscpDpoPKixA0/mSVxI7tDv/TZf5R5UuMErmJmGPoUZx5j
+ xtkvjBYXhirA74zeApTzxit0VuaV9OUuxfCNHx8jwhWgevl6GVwq6LIP/PB5WwNFXaVAPM
+ PbxMIlowHBiY7VUY3PYsJodnSVfuQR+tez5dLnqHY0fXte9lbbfWQbEX8b9ok6hbtyGJmS
+ 7R1HvIHnPvrcVn/3J2o/uEcdivhcTW4Hdud1qqDY/Kfq00wYJnHa++aF8tIpYADz4Y5wK8
+ t5ssidUNivwnbdPtSeLg6tPfs+/YwNuGnxZuSKdmwp2VnUFFDs04TaMpglWR5n3ZbNA/+6
+ S3zAHr/82I78vG7GcJA7CBdOvv8J/s0sD1lOKjdzK4jYLt0Wnz0hrsqrKyedfIcA6AOM6X
+ WZPkGZ+1Mdu5o+u1xX8gC19sHEwb5pLn4WzFeuPTecJhDaJeI8RTEMSVDzMWXrx434ecJO
+ rdzbGQXeikTEDKnSSz0IpX8PsFtXeVzkiTcgz4ORY/dDoZsiWOfriXhJGxMxdyLgLYq3AP
+ DZ9rQXz71HP/MqAvT3fVr7Fo7fCFjMfbW/hJ9pz40UBzy+Xfb65QxN9YAlGv0Gbtjp+XOL
+ HLIWiJYzPfhg0b3Iy+IXDaYmAfsEfFtA7M0yUoJmTiOm9R5dDMRSA0tQ5YTG0mzrSOSjCF
+ fN6bFranI3rJef6MUYo5jmzOK17To/xPFSKa7ASZBNE4jG5SzFNVVhsoiVKOQ1BWEBThlI
+ ++BdAdOqsREAQdou/eKQb3XHgTcDbw7T7YjrY+T7sl2gd+YHYcwImC/b3Enh+afZnlHy/B
+ yU6x/M/rE9zGhO0p3hdNx3ZvYnjqP0umzzffDZBhK10mfiw93a+DBMZ/m2chMPZ91e5fEO
+ VDfT6iCS7KfvockNNDwG3xLbMMRSunDQGvNoHGvuEn5Vljat/A1WWp05Vv7A==
+
+--_----OaL3OTF1UoK2CLOsEIqgvQ===_92/8A-28206-575801B6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="UTF-8"
+
+[ ](https://click.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA=
+~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-W=
+tStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b494094=
+7c099631289c64b&hash=3D4da418f69045a54&next=3Dhttp%3A//www.redrocksonline.c=
+om%3Futm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_=
+723193_new-shows-261202) =0A=0ANOTE: All times in this newsletter are in MS=
+T =E2=9B=B0=EF=B8=8F =0A=0A[ ](https://click.h.redrocksonline.com/f/a/p2rzY=
+nsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52g=
+nWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtK=
+ippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dht=
+tps%3A//www.axs.com/events/1700595/barry-can-t-swim-tickets%3Fskin%3Dredroc=
+ks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_=
+723193_new-shows-261202) =0A=0A[ Barry Can't Swim with Silva Bumpa, Avalanc=
+hes (DJ Set), HAAi =0AWednesday, April 14 =0AVenue Presale: Thursday, Decem=
+ber 3 at 11 AM =0APassword: MADONNA =0A=0AOn Sale: Friday, December 4 at 10=
+ AM ](https://click.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOs=
+RA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2=
+-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940=
+947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/event=
+s/1700595/barry-can-t-swim-tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26=
+utm_medium%3Demail%26utm_campaign%3Dhive_email_id_723193_new-shows-261202) =
+=0A=0A[ BUY TICKETS ](https://click.h.redrocksonline.com/f/a/p2rzYnsncDELfp=
+4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r=
+4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_81=
+8e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps%3A//w=
+ww.axs.com/events/1700595/barry-can-t-swim-tickets%3Fskin%3Dredrocks%26utm_=
+source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_723193_ne=
+w-shows-261202) =0A=0A[ ](https://click.h.redrocksonline.com/f/a/p2rzYnsncD=
+ELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurT=
+KP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOm=
+D_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps%3=
+A//www.axs.com/events/1698248/nelly-ashanti-tickets%3Fskin%3Dredrocks%26utm=
+_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_723193_n=
+ew-shows-261202) =0A=0A[ Nelly & Ashanti with Jadakiss, Lloyd =0ATuesday, J=
+une 1 =0AVenue Presale: Thursday, December 3 at 10 AM =0APassword: NELLYASH=
+ANTIRRX =0A=0AOn Sale: Friday, December 4 at 10 AM ](https://click.h.redroc=
+ksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn5=
+9Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKc=
+PMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da=
+418f69045a54&next=3Dhttps%3A//www.axs.com/events/1698248/nelly-ashanti-tick=
+ets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campai=
+gn%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ BUY TICKETS ](https://c=
+lick.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO=
+80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JN=
+Bz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c6=
+4b&hash=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/events/1698248/nelly=
+-ashanti-tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail=
+%26utm_campaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ ](https://=
+click.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DM=
+O80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7J=
+NBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c=
+64b&hash=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/events/1718688/herm=
+anos-gutierrez-tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3=
+Demail%26utm_campaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ Herm=
+anos Guti=C3=A9rrez with the Colorado Symphony Thursday, June 3 =0AVenue Pr=
+esale: Thursday, December 3 at 10 AM =0APassword: HARMONY =0A=0AOn Sale: Fr=
+iday, December 4 at 10 AM ](https://click.h.redrocksonline.com/f/a/p2rzYnsn=
+cDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWu=
+rTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKipp=
+OmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps=
+%3A//www.axs.com/events/1718688/hermanos-gutierrez-tickets%3Fskin%3Dredrock=
+s%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_7=
+23193_new-shows-261202) =0A=0A[ BUY TICKETS ](https://click.h.redrocksonlin=
+e.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1Hp=
+goZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQ=
+ortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f690=
+45a54&next=3Dhttps%3A//www.axs.com/events/1718688/hermanos-gutierrez-ticket=
+s%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign=
+%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ ](https://click.h.redrock=
+sonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59=
+Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcP=
+MyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da4=
+18f69045a54&next=3Dhttps%3A//www.axs.com/events/1712974/jackson-browne-tick=
+ets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campai=
+gn%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ Jackson Browne Tuesday,=
+ June 8 =0AVenue Presale: Thursday, December 3 at 10 AM =0APassword: ONEMPT=
+Y =0A=0AOn Sale: Friday, December 4 at 10 AM ](https://click.h.redrocksonli=
+ne.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1H=
+pgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmX=
+QortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69=
+045a54&next=3Dhttps%3A//www.axs.com/events/1712974/jackson-browne-tickets%3=
+Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3D=
+hive_email_id_723193_new-shows-261202) =0A=0A[ BUY TICKETS ](https://click.=
+h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM=
+9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3Zm=
+fQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&ha=
+sh=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/events/1712974/jackson-br=
+owne-tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26u=
+tm_campaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ ](https://clic=
+k.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80g=
+lM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3=
+ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&=
+hash=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/events/1722566/heilung-=
+tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_ca=
+mpaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ Heilung Sunday, Jun=
+e 13 =0AVenue Presale: Thursday, December 3 at 10 AM =0APassword: HEILUNGCO=
+ =0A=0AOn Sale: Friday, December 4 at 10 AM ](https://click.h.redrocksonlin=
+e.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1Hp=
+goZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQ=
+ortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f690=
+45a54&next=3Dhttps%3A//www.axs.com/events/1722566/heilung-tickets%3Fskin%3D=
+redrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_ema=
+il_id_723193_new-shows-261202) =0A=0A[ BUY TICKETS ](https://click.h.redroc=
+ksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn5=
+9Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKc=
+PMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da=
+418f69045a54&next=3Dhttps%3A//www.axs.com/events/1722566/heilung-tickets%3F=
+skin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dh=
+ive_email_id_723193_new-shows-261202) =0A=0A[ ](https://click.h.redrocksonl=
+ine.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1=
+HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfm=
+XQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f6=
+9045a54&next=3Dhttps%3A//www.axs.com/events/1721121/cross-canadian-ragweed-=
+tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_ca=
+mpaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ Cross Canadian Ragw=
+eed with Reckless Kelly, Micky and the Motorcars =0ASaturday, July 24 =0AVe=
+nue Presale: Thursday, December 3 at 10 AM =0APassword: RAGWEEDROCKS =0A=0A=
+On Sale: Friday, December 4 at 10 AM ](https://click.h.redrocksonline.com/f=
+/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFX=
+odukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKff=
+uy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&n=
+ext=3Dhttps%3A//www.axs.com/events/1721121/cross-canadian-ragweed-tickets%3=
+Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3D=
+hive_email_id_723193_new-shows-261202) =0A=0A[ BUY TICKETS ](https://click.=
+h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM=
+9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3Zm=
+fQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&ha=
+sh=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/events/1721121/cross-cana=
+dian-ragweed-tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3De=
+mail%26utm_campaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ ](http=
+s://click.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvR=
+f2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdv=
+Wd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631=
+289c64b&hash=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/events/1644914/=
+get-the-led-out-tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%=
+3Demail%26utm_campaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ Get=
+ The Led Out Thursday, September 16 =0AVenue Presale: NOW =0APassword: GTLO=
+ =0A=0AOn Sale: Friday, December 4 at 10 AM ](https://click.h.redrocksonlin=
+e.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1Hp=
+goZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQ=
+ortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f690=
+45a54&next=3Dhttps%3A//www.axs.com/events/1644914/get-the-led-out-tickets%3=
+Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3D=
+hive_email_id_723193_new-shows-261202) =0A=0A[ BUY TICKETS ](https://click.=
+h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM=
+9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3Zm=
+fQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&ha=
+sh=3D4da418f69045a54&next=3Dhttps%3A//www.axs.com/events/1644914/get-the-le=
+d-out-tickets%3Fskin%3Dredrocks%26utm_source%3Dhive%26utm_medium%3Demail%26=
+utm_campaign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ ](https://cli=
+ck.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80=
+glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz=
+3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b=
+&hash=3D4da418f69045a54&next=3Dhttps%3A//www.ent.com/campaigns/red-rocks/%3=
+Futm_source%3Dredrocks%26utm_campaign%3Dred-rocks-26%26utm_medium%3Ddisplay=
+) =0A=0A# A Word from Our Partner =0A=0ADoes a $200 bonus sound like your j=
+am=3F Feel good about your money. Claim your bonus when you open a new No S=
+trings Checking=C2=AE account. Good vibes, human connections =E2=80=94 that=
+=E2=80=99s the credit union experience at Wings, an Official Partner of Red=
+ Rocks Amphitheatre. Insured by NCUA. =0A=0A[ LEARN MORE ](https://click.h.=
+redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9k=
+I2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ=
+_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=
+=3D4da418f69045a54&next=3Dhttps%3A//www.ent.com/campaigns/red-rocks/%3Futm_=
+source%3Dredrocks%26utm_campaign%3Dred-rocks-26%26utm_medium%3Ddisplay) =0A=
+=0A[ ](https://click.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJO=
+sRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq=
+2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b494=
+0947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps%3A//www.united.com/e=
+n-us/flights-from-denver%3Futm_source%3Dhive%26utm_medium%3Demail%26utm_cam=
+paign%3Dhive_email_id_723193_new-shows-261202) =0A[ ](https://click.h.redro=
+cksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn=
+59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLK=
+cPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4d=
+a418f69045a54&next=3Dhttps%3A//www.united.com/en-us/flights-from-denver%3Fu=
+tm_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_723193=
+_new-shows-261202) =0A[ ](https://click.h.redrocksonline.com/f/a/p2rzYnsncD=
+ELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurT=
+KP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOm=
+D_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttp%3A=
+//www.redrocksonline.com%3Futm_source%3Dhive%26utm_medium%3Demail%26utm_cam=
+paign%3Dhive_email_id_723193_new-shows-261202) =0A=0A[ ](https://click.h.re=
+drocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2=
+rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_a=
+yLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=
+=3D4da418f69045a54&next=3Dhttps%3A//www.instagram.com/redrocksco/%3Futm_sou=
+rce%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_723193_new-s=
+hows-261202 "Instagram") =0A[ ](https://click.h.redrocksonline.com/f/a/p2rz=
+YnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52=
+gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vt=
+KippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dh=
+ttps%3A//twitter.com/RedRocksCO%3Futm_source%3Dhive%26utm_medium%3Demail%26=
+utm_campaign%3Dhive_email_id_723193_new-shows-261202 "X") =0A[ ](https://cl=
+ick.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO8=
+0glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNB=
+z3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64=
+b&hash=3D4da418f69045a54&next=3Dhttps%3A//www.facebook.com/RedRocksCO%3Futm=
+_source%3Dhive%26utm_medium%3Demail%26utm_campaign%3Dhive_email_id_723193_n=
+ew-shows-261202 "Facebook") =0A[ ](https://click.h.redrocksonline.com/f/a/p=
+2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXoduk=
+j52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N=
+9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=
+=3Dhttps%3A//www.youtube.com/redrocksco%3Futm_source%3Dhive%26utm_medium%3D=
+email%26utm_campaign%3Dhive_email_id_723193_new-shows-261202 "Youtube") =0A=
+[ ](https://click.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA=
+~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-W=
+tStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b494094=
+7c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps%3A//open.spotify.com/us=
+er/nmy792ds95m2bripjaupphk0b%3Fsi%3Dfa66d7154cfe4e57%26utm_source%3Dhive%26=
+utm_medium%3Demail%26utm_campaign%3Dhive_email_id_723193_new-shows-261202 "=
+Spotify") =0A[ ](https://click.h.redrocksonline.com/f/a/p2rzYnsncDELfp4_l0m=
+nvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU=
+3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab=
+411-66b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps%3A//www.ti=
+ktok.com/%40redrocksonline%3Flang%3Den%26utm_source%3Dhive%26utm_medium%3De=
+mail%26utm_campaign%3Dhive_email_id_723193_new-shows-261202 "Tiktok") =0A=
+=0AYou are receiving this email because you signed up with Red Rocks Amphit=
+heatre =0A=0A1345 Champa Street, Denver, CO 80204 =0A=0AWant to stop receiv=
+ing messages from Red Rocks Amphitheatre=3F [Unsubscribe](https://click.h.r=
+edrocksonline.com/f/a/p2rzYnsncDELfp4_l0mnvg~~/AAJOsRA~/4bwQvRf2DMO80glM9kI=
+2rTn59Kli1HpgoZGnFXodukj52gnWurTKP7r4KfZU3GEorqIdqq2-WtStEcvdvWd7JNBz3ZmfQ_=
+ayLKcPMyfmXQortsKffuy4N9vtKippOmD_818e2ab411-66b4940947c099631289c64b&hash=
+=3D4da418f69045a54&next=3Dhttps://app.hive.co/email/unsubscribe/tour/=3Ftou=
+r_id=3D128270&user_id=3D117442424&hash=3D776fe2f9fed3fa1&utm_source=3Dhive&=
+utm_medium=3Demail&utm_campaign=3Dhive_email_id_723193_new-shows-261202)
+--_----OaL3OTF1UoK2CLOsEIqgvQ===_92/8A-28206-575801B6
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html><html xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:=
+schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:offi=
+ce"><head> <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"> <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial=
+-scale=3D1.0"> <meta name=3D"x-apple-disable-message-reformatting"> <meta h=
+ttp-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge"> <style type=3D"text/cs=
+s"> @media only screen and (min-width: 660px) { .u-row { width: 640px !impo=
+rtant; } .u-row .u-col { vertical-align: top; } .u-row .u-col-100 { width: =
+640px !important; } } @media only screen and (max-width: 660px) { .u-row-co=
+ntainer { max-width: 100% !important; padding-left: 0px !important; padding=
+-right: 0px !important; } .u-row { width: 100% !important; } .u-row .u-col =
+{ display: block !important; width: 100% !important; min-width: 320px !impo=
+rtant; max-width: 100% !important; } .u-row .u-col > div { margin: 0 auto; =
+}} body{margin:0;padding:0}table,td,tr{border-collapse:collapse;vertical-al=
+ign:top}p{margin:0}.ie-container table,.mso-container table{table-layout:fi=
+xed}*{line-height:inherit}a[x-apple-data-detectors=3Dtrue]{color:inherit!im=
+portant;text-decoration:none!important}table, td { color: #000000; } #u_bod=
+y a { color: #b84405; text-decoration: none; } @media only screen and (max-=
+width: 660px) { #u_content_image_20 .v-src-width { width: 100% !important; =
+} #u_content_image_20 .v-src-max-width { max-width: 100% !important; } } @m=
+edia (max-width: 480px) { #u_content_image_10 .v-src-width { width: 100% !i=
+mportant; } #u_content_image_10 .v-src-max-width { max-width: 1280px !impor=
+tant; } #u_content_image_14 .v-src-width { width: 25% !important; } #u_cont=
+ent_image_14 .v-src-max-width { max-width: 25% !important; } } </style> <st=
+yle type=3D"text/css"> html, html a, body, body a { -webkit-font-smoothing:=
+ antialiased; text-shadow: 1px 1px 1px rgba(0,0,0,0.004); } .u_body { width=
+: 100%; } .u-row { display: table; } .u_row { width: 100%; } .u_content_tex=
+t { width: 100%; } .u_content_image { width: 100%; } .u_content_social { wi=
+dth: 100%; } .u_content_button { width: 100%; } .u_content_divider { width:=
+ 100%; } .u_content_social tbody tr td div div { max-width: 100% !important=
+; } @media only screen and (max-width: 570px) { img.fullwidth { max-width: =
+100% !important; } .u_content_social tbody tr td div div table { display: i=
+nline-block; margin-right: 7.5px !important; margin-left: 7.5px !important;=
+ margin-top: 7.5px !important; margin-bottom: 7.5px !important; float: none=
+; } /* Upcoming Events Tool: Vertical layout - collapse columns to single c=
+olumn on mobile */ .hive-stack-mobile.hive-events-table, .hive-stack-mobile=
+.hive-events-table > tbody, .hive-stack-mobile.hive-events-table > tbody >=
+ tr, .hive-stack-mobile.hive-events-table > tbody > tr > td { display: bloc=
+k !important; width: 100% !important; } .hive-stack-mobile.hive-events-tabl=
+e > tbody > tr > td { padding-left: 0 !important; padding-right: 0 !importa=
+nt; } .hive-stack-mobile.hive-events-table img { width: 100% !important; he=
+ight: auto !important; } /* Upcoming Events Tool: Horizontal layout - colla=
+pse to vertical on mobile */ .hive-stack-mobile .hive-horizontal-layout, .h=
+ive-stack-mobile .hive-horizontal-layout > div { display: block !important;=
+ width: 100% !important; } .hive-stack-mobile .hive-horizontal-layout img {=
+ width: 100% !important; height: auto !important; margin-bottom: 10px; } /*=
+ Cropped images render as a background-image <div role=3D"img"> (see render=
+er.js), so the img selector above doesn't match them. Apply the same gap he=
+re. */ .hive-stack-mobile .hive-horizontal-layout div[role=3D"img"] { margi=
+n-bottom: 10px; } .hive-stack-mobile .hive-horizontal-layout td { padding-l=
+eft: 0 !important; padding-right: 0 !important; } } @media only screen and =
+(min-width:480px) { .hive-email-col-1{ width: 100%!important; } .hive-email=
+-col-2{ width: 50%!important; } .hive-email-col-3{ width: 33%!important; } =
+.hive-email-col-4{ width: 25%!important; } .hive-email-col-5{ width: 20%!i=
+mportant; } .hive-email-col-6{ width: 16%!important; } } </style> <style ty=
+pe=3D"text/css"> a[href] { color: #b84405; text-decoration: none; } </style=
+> <title>Just Announced: Nelly & Ashanti, Jackson Browne, Hermanos Guti=C3=
+=A9rrez, and more...</title></head><body class=3D"clean-body u_body" style=
+=3D"margin: 0;padding: 0;-webkit-text-size-adjust: 100%;background-color: #=
+ffffff;color: #000000">=0D=0A<div style=3D"color:transparent;visibility:hid=
+den;opacity:0;font-size:0px;border:0;max-height:1px;width:1px;margin:0px;pa=
+dding:0px;border-width:0px!important;display:none!important;line-height:0px=
+!important;"><img border=3D"0" width=3D"1" height=3D"1" src=3D"https://clic=
+k.h.redrocksonline.com/q/Jzjyom3gC6GYo1XkpZMISA~~/AAJOsRA~/fP2KjkVmjGibmm6G=
+zGedMWpZqBXkPVdtaSc3ZU7QmfnRt7RkmiYtnVJDuA11tkc6syeoRO4m5jLkiGWYbCWcEw~~" a=
+lt=3D""/></div>=0D=0A   <table role=3D"presentation" id=3D"u_body" style=3D=
+"border-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-table-=
+lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;min-width: 320px;Marg=
+in: 0 auto;background-color: #ffffff;width:100%" cellpadding=3D"0" cellspac=
+ing=3D"0"> <tbody> <tr style=3D"vertical-align: top"> <td style=3D"word-bre=
+ak: break-word;border-collapse: collapse !important;vertical-align: top">  =
+<div class=3D"u-row-container" style=3D"padding: 0px;background-color: #f4f=
+2eb;"> <div class=3D"u-row" style=3D"margin: 0 auto;min-width: 320px;max-wi=
+dth: 640px;overflow-wrap: break-word;word-wrap: break-word;word-break: brea=
+k-word;background-color: transparent;"> <div style=3D"border-collapse: coll=
+apse;display: table;width: 100%;height: 100%;background-color: transparent;=
+">  <div class=3D"u-col u-col-100" style=3D"max-width: 320px;min-width: 640=
+px;display: table-cell;vertical-align: top;"> <div style=3D"height: 100%;wi=
+dth: 100% !important;border-radius: 0px;-webkit-border-radius: 0px; -moz-bo=
+rder-radius: 0px;"> <div style=3D"box-sizing: border-box; height: 100%; pad=
+ding: 0px;border-top: 0px solid transparent;border-left: 0px solid transpar=
+ent;border-right: 0px solid transparent;border-bottom: 0px solid transparen=
+t;border-radius: 0px;-webkit-border-radius: 0px; -moz-border-radius: 0px;">=
+ <table id=3D"u_content_image_10" style=3D"font-family:helvetica,sans-serif=
+;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-brea=
+k:break-word;padding:0px;font-family:helvetica,sans-serif;" align=3D"left">=
+ <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"> <tbody><tr> <td style=3D"padding-right: 0px;padding-le=
+ft: 0px;" align=3D"center"> <a href=3D"https://click.h.redrocksonline.com/f=
+/a/SuCp0ZDzZIqHKSA3SW_MFQ~~/AAJOsRA~/RBDWJVbboUDwHabg8wZ8sTq4PRJbsoAhn-d33v=
+9-FhREhpqBCl2wgOAxhXnziSt1cz4z8I2QWjpSYI-SF5Gsx1RgY8tZzkaCaUcJiaE6YDFomoAS9=
+Ut-GDjedgx4BLUEzz9Ht6bQvhvBwugbmglbXJ1KRrYLb3KxhzXHdr5kSwmYstB22m8z-ydgZSpi=
+nyA3z2KbGRGfAzuWe9dXfudFBI9Zu_TFD0zA45_GOE50TgOWeaHW-pFBUCoKencN2BAGVKfhvsm=
+8CbAyM9BJ_gjvfvrIH2NuBonRdM260twZt5lhdxtFz4O2BKO8UBfzvGsW6S2qMvPBoR3j6UW5yT=
+-g2itfetFcmGcoRLDnwcCGTevrQYKnz_hcdZpeGgCAHeot" target=3D"_blank"> <img ali=
+gn=3D"center" border=3D"0" src=3D"https://i.hive-cdn.com/upload/c_limit,w_1=
+280/v1/unlayer_uploaded_images/RRA-001_JustAnnounced_Sponsor_010626_kxdsor"=
+ alt=3D"" title=3D"" style=3D"outline: none;text-decoration: none;-ms-inter=
+polation-mode: bicubic;clear: both;display: inline-block !important;border:=
+ none;height: auto;float: none;width: 100%;max-width: 640px;" width=3D"640"=
+ class=3D"v-src-width v-src-max-width"> </a> </td> </tr></tbody></table> </=
+td> </tr> </tbody></table> </div> </div></div>  </div> </div></div><div cla=
+ss=3D"u-row-container" style=3D"padding: 0px;background-color: #f4f2eb;"> <=
+div class=3D"u-row" style=3D"margin: 0 auto;min-width: 320px;max-width: 640=
+px;overflow-wrap: break-word;word-wrap: break-word;word-break: break-word;b=
+ackground-color: transparent;"> <div style=3D"border-collapse: collapse;dis=
+play: table;width: 100%;height: 100%;background-color: transparent;">  <div=
+ class=3D"u-col u-col-100" style=3D"max-width: 320px;min-width: 640px;displ=
+ay: table-cell;vertical-align: top;"> <div style=3D"background-color: #ffff=
+ff;height: 100%;width: 100% !important;border-radius: 0px;-webkit-border-ra=
+dius: 0px; -moz-border-radius: 0px;"> <div style=3D"box-sizing: border-box;=
+ height: 100%; padding: 0px;border-top: 0px solid transparent;border-left: =
+0px solid transparent;border-right: 0px solid transparent;border-bottom: 0p=
+x solid transparent;border-radius: 0px;-webkit-border-radius: 0px; -moz-bor=
+der-radius: 0px;"> <table style=3D"font-family:helvetica,sans-serif;" role=
+=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:break=
+-word;padding:7px;font-family:helvetica,sans-serif;" align=3D"left"> <div s=
+tyle=3D"font-size: 14px; line-height: 140%; text-align: left; word-wrap: br=
+eak-word;"> <div style=3D"line-height: 19.6px; font-size: 14px; text-align:=
+ left; overflow-wrap: break-word;"><p style=3D"line-height: 140%; margin: 0=
+px; text-align: center;"><span style=3D"line-height: 19.6px;"><strong style=
+=3D"line-height: inherit;">NOTE: </strong>All times in this newsletter are =
+in MST =E2=9B=B0=EF=B8=8F</span></p></div> </div> </td> </tr> </tbody></tab=
+le><table style=3D"font-family:helvetica,sans-serif;" role=3D"presentation"=
+ cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <=
+tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;padding:8px=
+;font-family:helvetica,sans-serif;" align=3D"left"> <table role=3D"presenta=
+tion" aria-label=3D"divider" align=3D"center" border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse;table=
+-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0p=
+t;vertical-align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: =
+100%"> <tbody> <tr style=3D"vertical-align: top"> <td style=3D"word-break: =
+break-word;border-collapse: collapse !important;vertical-align: top;border-=
+top: 1px solid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height-rule=
+: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">  </td=
+> </tr> </tbody> </table> </td> </tr> </tbody></table><table style=3D"font-=
+family:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflo=
+w-wrap:break-word;word-break:break-word;padding:10px 0px;font-family:helvet=
+ica,sans-serif;" align=3D"left"> <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;" align=3D=
+"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" al=
+ign=3D"center"> <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap=
+: break-word;padding:0px;" align=3D"center"> <table width=3D"100%" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding=
+-right: 0px;padding-left: 0px;" align=3D"center"> <a href=3D"https://click.=
+h.redrocksonline.com/f/a/5Px0odGyqKB4g_BASRVqug~~/AAJOsRA~/asQewQKuK9OVA367=
+Tc_cDPGZQQHZMLh8GmxM1hELerYZ5sj5RfIpms9q7E8MdyiD0EC_dmjKiqhdoRnaKycVpRjHqA6=
+BKYayUl1iJJPPykYYP5LbY1zAvkdsgHQxEV6ExQ0f0S1y3qCgWQ8-N9blEoNHcPmnmXFoLMt6AV=
+qKWv5kGxvL4K1UU3PNb-2jzDzz0kibd3ZF0MERr92FbKahEs9AlmGTXMWYtKQ1ZuWwCfAK7aKjH=
+dqq28u9zXk2quu8ODKW4gxCMhHMTAbYUVbhIwnoN6hpNog4HBkYHvvuJSzMIBonpYVWrqtkXVfK=
+Qw8BJC6Oo3XF4FKm86LYAYw9E5HW-s0ITSG7feHp_LdcH5vLzacn8T5Vs9iBJSW8I87nwYrbt5w=
+lT2c3_wplFOsjHXdKReFj0hPfOAIE0yn2UZBqEfEg-MjzVUIeMW6DF-sM" style=3D"cursor:=
+ pointer;"> <img align=3D"center" border=3D"0" width=3D"620" src=3D"https:/=
+/i.hive-cdn.com/fetch/s--QXw__Ar6--/c_limit,w_1100/https://images.discovery=
+-prod.axs.com/2026/12/barry-can-t-swim-tickets_04-14-27_17_6b0e12bfb8403.pn=
+g" alt=3D"Barry Can't Swim" title=3D"Barry Can't Swim" style=3D"outline: no=
+ne;text-decoration: none;-ms-interpolation-mode: bicubic;clear: both;displa=
+y: block !important;border: none;height: auto;float: none;width: auto;max-w=
+idth: 100%;" class=3D"fullwidth"> </a> </td> </tr> </tbody> </table> </td> =
+</tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody> =
+</table> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-w=
+ord;word-break:break-word;padding:10px;" align=3D"center"> <table width=3D"=
+100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td st=
+yle=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"> <table role=
+=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:0 0 20p=
+x 0;" align=3D"center"> <div style=3D"line-height: 120%;text-align: center;=
+font-family: inherit;"> <a href=3D"https://click.h.redrocksonline.com/f/a/F=
+WD6EwTXf-yvLhMSFNpXrw~~/AAJOsRA~/ZWAEz2aP71Xjtc4g0Dnr9SWlcYkI1MlbD29V8Vozht=
+QkO1Pf1V7zQVXDyKhkY0S4vehzUh_rOgDHcA8khkNIc8SQgV_4tL9m8qxgSWe_URwvgJ93v2ReW=
+etSDK5q0QqqNduy448MT65IOldS0PCMwlKhX3dYQD5_sEzFnTPvrHE08O2UfoZbRqBVmYjc5F0U=
+I4iyLKQHredoVe-KJD8CCnBG4VvjjHtXzCy2Y6Z9JLaMmZ1icOl3Kp39w9-viMUaIyNJ32OVMnm=
+rokAd_3k6YoOUVr8b5du81KnD_cvCjs39X-4qVI82zbIJmucluTk2oylwQ-9plyTRU-ZI12WDLi=
+juTH-b4STBK6Ha_K308v2AkgmsqAS1RGB9FJVgT8IF3W1dErNz-kmnP0PZp4p3ULCreOipwm0KC=
+e036nbnPc-WRtAycvCnerzqhWCv-7Zn" style=3D"line-height: 120%;cursor: pointer=
+;text-decoration: none;"> <p style=3D"margin: 0; font-size: 4px;line-height=
+: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 18px;line-height: 120=
+%;cursor: pointer;text-decoration: none;color: #000;"> <strong>Barry Can't =
+Swim</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;=
+">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height: 120%;curso=
+r: pointer;text-decoration: none;color: #000;"> <strong>with Silva Bumpa, A=
+valanches (DJ Set), HAAi<br>Wednesday, April 14</strong> </p> <p style=3D"m=
+argin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin:=
+ 0; font-size: 14px;line-height: 120%;cursor: pointer;text-decoration: none=
+;color: #000;"> <br>Venue Presale: Thursday, December 3 at 11 AM<br>Passwor=
+d: <b>MADONNA</b><br><br>On Sale: Friday, December 4 at 10 AM </p> </a> </d=
+iv> </td> </tr> </tbody> </table> <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap: break-word;padding:0;" align=3D"center"> <div style=3D"=
+text-align: center"> <a href=3D"https://click.h.redrocksonline.com/f/a/pia1=
+GvSJPAgipOwXCMkDMg~~/AAJOsRA~/37d9pmHDVHimNwOj1NYxE-2AT0VQnXkcGS-BcTXOtY4gG=
+Zx9XwpuAqzeRGsMWIhwCxA87WRDiGD81am8jHHW8GazXzUM5gwkepDn-xLWId_OeFRxxf98SvMZ=
+yQOBZ50PEUfE2lyID1fJ232-OQtshS5xmi9ozdXtE3SQJke-ckZfRuRzx_gO0Mnd3Mbwfi7vYag=
+DtVjdag9CyhwpQt-X8m7Ve8dR27xhLOwVa0WBrF5PCRCaz0uWa8bhRTdgzpGWIN-XzR45gjOco7=
+s4FYyqdggq_I1EDnPN9PwAS5J7N3_3ATtlEKGLh_mZmHJ2FJCclNdha4P8sKG-FcOkJ2B_eylZW=
+4mQXZCSvEN1CL1qmS-SFZDgtQybmCJOpXaL6Iw3K2ReSslkGekfk25M2A-Rg4VeBbvS2iHDZVxW=
+NvJpMBtpsIvla7fB0spY_SghwBWf" target=3D"_blank" style=3D"display: inline-bl=
+ock;text-decoration: none;-webkit-text-size-adjust: none;text-align: center=
+;color: #FFF;background-color: #b84405;border-radius: 3px;-webkit-border-ra=
+dius: 3px;-moz-border-radius: 3px;width: auto;padding: 10px 18px;font-famil=
+y: inherit;mso-border-alt: none;border-top-width: 0px;border-top-style: sol=
+id;border-top-color: #000;border-left-width: 0px;border-left-style: solid;b=
+order-left-color: #000;border-right-width: 0px;border-right-style: solid;bo=
+rder-right-color: #000;border-bottom-width: 0px;border-bottom-style: solid;=
+border-bottom-color: #000;"> <span style=3D"font-family: inherit;line-heigh=
+t:120%;"> <span style=3D"font-size: 16px;line-height: 120%;color: #FFF">BUY=
+ TICKETS</span> </span> </a> </div> </td> </tr> </tbody> </table> </td> </t=
+r> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody></ta=
+ble><table style=3D"font-family:helvetica,sans-serif;" role=3D"presentation=
+" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> =
+<tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;padding:10=
+px;font-family:helvetica,sans-serif;" align=3D"left"> <table role=3D"presen=
+tation" aria-label=3D"divider" align=3D"center" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse;tab=
+le-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: =
+0pt;vertical-align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adjust=
+: 100%"> <tbody> <tr style=3D"vertical-align: top"> <td style=3D"word-break=
+: break-word;border-collapse: collapse !important;vertical-align: top;borde=
+r-top: 1px solid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height-ru=
+le: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">  </=
+td> </tr> </tbody> </table> </td> </tr> </tbody></table><table style=3D"fon=
+t-family:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cel=
+lspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overf=
+low-wrap:break-word;word-break:break-word;padding:10px 0px;font-family:helv=
+etica,sans-serif;" align=3D"left"> <table role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;" align=3D=
+"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=
+=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" al=
+ign=3D"center"> <table role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap=
+: break-word;padding:0px;" align=3D"center"> <table width=3D"100%" cellpadd=
+ing=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding=
+-right: 0px;padding-left: 0px;" align=3D"center"> <a href=3D"https://click.=
+h.redrocksonline.com/f/a/KE4htf65jMAVN1Fg4W-hSA~~/AAJOsRA~/YCM2A7QXO60wbvBb=
+Owyg-BvDXnXQvThWZzwz-KkMiqNkFt0sfeNtJm8RtD8l5ourujf5gIgMc1zavKbo8-jbpk8mlK6=
+aJTyXxO9ntNOMMMracbavOWEznaAGrzvEM2UzFaTLYSbouOR9v3-6DsqSIoJuEp0o0KarJj-sSS=
+gerb7FKJpHwrCyskfYa5hqkF-hVcdR62GbX6F14d2VzalG4UoEwBRrrRpY5hfmkp-c6AFs2-NWg=
+14Pcej0aK99Fjz3coyqN-4JkOVv7sF8Pll1pha1dbz5uQXEVuPodpZi9sa8ci-HlDQkdfF_gYDV=
+B3va1UfPhWFcr5fd2bRKi1QpxbRcVFjY1VmfwJRj688CR2mcAt0BLWa9AcLIEaiWUcjlmat9Pda=
+aH1BrzzqbGicLnAMusWdqmQHj8ik-Cl_DR1b-w2qouwqdg2khE5IEQtuz" style=3D"cursor:=
+ pointer;"> <img align=3D"center" border=3D"0" width=3D"620" src=3D"https:/=
+/i.hive-cdn.com/fetch/s--X1N02e91--/c_limit,w_1100/https://images.discovery=
+-prod.axs.com/2026/12/nelly-ashanti-tickets_06-01-27_17_6b0f5e475cbad.png" =
+alt=3D"Nelly &amp; Ashanti" title=3D"Nelly &amp; Ashanti" style=3D"outline:=
+ none;text-decoration: none;-ms-interpolation-mode: bicubic;clear: both;dis=
+play: block !important;border: none;height: auto;float: none;width: auto;ma=
+x-width: 100%;" class=3D"fullwidth"> </a> </td> </tr> </tbody> </table> </t=
+d> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbod=
+y> </table> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:brea=
+k-word;word-break:break-word;padding:10px;" align=3D"center"> <table width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <t=
+d style=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"> <table =
+role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" bo=
+rder=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:0 0=
+ 20px 0;" align=3D"center"> <div style=3D"line-height: 120%;text-align: cen=
+ter;font-family: inherit;"> <a href=3D"https://click.h.redrocksonline.com/f=
+/a/5XbRadsevsmbYWEKDeiCFQ~~/AAJOsRA~/_h7yqT94VWDjEsukktZppK3x8tbJWYB7DqFq8L=
+cBlgShQ0B_Or23fiYO90RberkYqAN4lwv_c9iHw_gP2e5G6IV_E5v4MPhvTpgaFG5hgrS31Pll9=
+UvutjJoOuV7rC12ENjgRlaMJ0N7DXtIy3xJI3VinFGz4DrDzR5NMBJmgJWwL4-mnatxABpAjG03=
+yOUfS6DFOUnOiDgLzh90HrxmQUmQHwfJSLm2UiGWCMvJDlukY4lN7UCqWsWVtfcgFEuuwZ7b5r1=
+dIVVz1seKJfLmdV_y6Zi7nMVtDli-fRBodo6xu0Rp0A3oHaSjv48MWBe2XyCEeQyBa_EWNyVLo9=
+1YtJsYXcNSZkqznxMut0e_wczQSQtHMGdj1GXKZq8cn6kJmdCu1RznXkjLvg7KLCjIoELGHKJDQ=
+CHQlXNzoURINt1v4SJdVDNZGqII2QMWLqdo" style=3D"line-height: 120%;cursor: poi=
+nter;text-decoration: none;"> <p style=3D"margin: 0; font-size: 4px;line-he=
+ight: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 18px;line-height:=
+ 120%;cursor: pointer;text-decoration: none;color: #000;"> <strong>Nelly &a=
+mp; Ashanti</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-height=
+: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height: 120=
+%;cursor: pointer;text-decoration: none;color: #000;"> <strong>with Jadakis=
+s, Lloyd<br>Tuesday, June 1</strong> </p> <p style=3D"margin: 0; font-size:=
+ 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;=
+line-height: 120%;cursor: pointer;text-decoration: none;color: #000;"> <br>=
+Venue Presale: Thursday, December 3 at 10 AM<br>Password: <b>NELLYASHANTIRR=
+X</b><br><br>On Sale: Friday, December 4 at 10 AM </p> </a> </div> </td> </=
+tr> </tbody> </table> <table role=3D"presentation" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow=
+-wrap: break-word;padding:0;" align=3D"center"> <div style=3D"text-align: c=
+enter"> <a href=3D"https://click.h.redrocksonline.com/f/a/4ruNBd71CRjiRJ4Vq=
+3-f6Q~~/AAJOsRA~/yA8IdCHR1p9nrMVYQOmqoiPugREOB6M9lkR4n8N77w0WH9VS8rNm2S12c5=
+79UEm9g4_dd9ht761xRlpdkHh13uAQhrt2CVg2JSG9nkk1yEDIMlGs-s0RiYXBKw-4s6-HNlAtv=
+e62FpweQFbzVT2O8OjZ452HswlLG985VVD3wpoSCk9RNWC2pCbHjsQFsCy4dnqDawq3SUeDkhc2=
+5_gyl0StQop2-MPlSMo_igwlGH1UGKof-pDqGFOYvZIj1q0wu6aE0msPpyIvGIQ6qUZnopLSFu-=
+IqMJDnmEYW-zYMSeLNwXsHMoMv16S52aIJ8Qzj39W1E9Vt94xfpuEyYfKoDCb6tZHYHZrcNqceO=
+QmDJ0fKy-mzaKj5VLNJ5vcZT-oTUw612fjEqNCk-5qrVOLs4RmKPjxqkomxO-gA5tIw4LVey7Br=
+Lh7M2LAvaw_GcXa" target=3D"_blank" style=3D"display: inline-block;text-deco=
+ration: none;-webkit-text-size-adjust: none;text-align: center;color: #FFF;=
+background-color: #b84405;border-radius: 3px;-webkit-border-radius: 3px;-mo=
+z-border-radius: 3px;width: auto;padding: 10px 18px;font-family: inherit;ms=
+o-border-alt: none;border-top-width: 0px;border-top-style: solid;border-top=
+-color: #000;border-left-width: 0px;border-left-style: solid;border-left-co=
+lor: #000;border-right-width: 0px;border-right-style: solid;border-right-co=
+lor: #000;border-bottom-width: 0px;border-bottom-style: solid;border-bottom=
+-color: #000;"> <span style=3D"font-family: inherit;line-height:120%;"> <sp=
+an style=3D"font-size: 16px;line-height: 120%;color: #FFF">BUY TICKETS</spa=
+n> </span> </a> </div> </td> </tr> </tbody> </table> </td> </tr> </tbody> <=
+/table> </td> </tr> </tbody> </table> </td> </tr> </tbody></table><table st=
+yle=3D"font-family:helvetica,sans-serif;" role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-famil=
+y:helvetica,sans-serif;" align=3D"left"> <table role=3D"presentation" aria-=
+label=3D"divider" align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse;table-layout: fi=
+xed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-=
+align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%"> <tbo=
+dy> <tr style=3D"vertical-align: top"> <td style=3D"word-break: break-word;=
+border-collapse: collapse !important;vertical-align: top;border-top: 1px so=
+lid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height-rule: exactly;-=
+ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">  </td> </tr> </t=
+body> </table> </td> </tr> </tbody></table><table style=3D"font-family:helv=
+etica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:brea=
+k-word;word-break:break-word;padding:10px 0px;font-family:helvetica,sans-se=
+rif;" align=3D"left"> <table role=3D"presentation" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow=
+-wrap:break-word;word-break:break-word;padding:10px;" align=3D"center"> <ta=
+ble width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody=
+> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"=
+> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;pa=
+dding:0px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;pad=
+ding-left: 0px;" align=3D"center"> <a href=3D"https://click.h.redrocksonlin=
+e.com/f/a/BaDMUe2L5cDI5qWt_jFvDw~~/AAJOsRA~/kmwHAsoC_33AVCvmtYAdllyNJVQo0I_=
+MnazMaqjW85r9cUskoayv7NDXkSNMZXCVvBs8DNaMVnrBOTh6P2foT1tgfMUL-FShl47nh8Sp3U=
+w8iZgm0DqjI1CiJjQ9lJjrXM8Qa6exvWPSyNYD2Dtmhj2N8vs7VemoSiHSFdUW7tpP2cERlESvb=
+w6a8UFPIMqNF8W6WzfALfSB99kJWRApRDx2rVR4ATNvCLZKsCqHLNgB2LFQkzCtpuudF-LNm2Du=
+RvDY-AWRc0V90I3ecXv5sgJHga0QWKuHmQBqJDzM7gaezOcuNYuhs8apN-NVUGLvcby9YnPrpYK=
+csOk64JQtuI2ZlErG7sCMIhCRd96_gjl2FmYNF9qCKtDMRJ7sljkxKz_jYd5N8-5cl3D4_2D3WY=
+wGUHWL8fopYOjmFv6JHDuyO8aYMCNT9GS4RhPr5_DGTUTPVr7uKvDU2gG4Wa4XQQ~~" style=
+=3D"cursor: pointer;"> <img align=3D"center" border=3D"0" width=3D"620" src=
+=3D"https://i.hive-cdn.com/fetch/s--Jakha8BP--/c_limit,w_1100/https://image=
+s.discovery-prod.axs.com/2026/11/hermanos-gutierrez-tickets_06-03-27_17_6b0=
+de65d599ea.png" alt=3D"Hermanos Guti=C3=A9rrez" title=3D"Hermanos Guti=C3=
+=A9rrez" style=3D"outline: none;text-decoration: none;-ms-interpolation-mod=
+e: bicubic;clear: both;display: block !important;border: none;height: auto;=
+float: none;width: auto;max-width: 100%;" class=3D"fullwidth"> </a> </td> <=
+/tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody> <=
+/table> </td> </tr> </tbody> </table> <table role=3D"presentation" cellpadd=
+ing=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td s=
+tyle=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;" align=
+=3D"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bord=
+er=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" =
+align=3D"center"> <table role=3D"presentation" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wra=
+p: break-word;padding:0 0 20px 0;" align=3D"center"> <div style=3D"line-hei=
+ght: 120%;text-align: center;font-family: inherit;"> <a href=3D"https://cli=
+ck.h.redrocksonline.com/f/a/m_8M00qENQxClFrFuFmTkA~~/AAJOsRA~/eUr9Qktr2vd9a=
+f8VoWYOawL3F3-1YRInFXdjHNLDljAQI8MKeYfrvaOdRbxUaumrtB8aKqFiqpMyOHrOEwHNz5dg=
+7L6s1c-Zz1pKBMa2KTNDp_vbBctcu0bwXje09rsWH7I-Kg8BsWhcd3WOYstW-Dsis3pp3_5rk2m=
+mvQ-x706N0wosB-FLOIWdz3HMXB_8f3GLAvUGgDWsblHd8jn4Po_7tF1kuogbOtQhsRR5bV6PIi=
+ulgX7Lgd8TB89vEYk3IsvUcWi_8ED1QswQUJnBFlRboWeOGfhbnRqWW7UquUrqsPMzdVZ94VMFg=
+U9QE7y2hqlNwWIB5x3s2DboI4IPSN3B-flW79f5qIuP1Ur8Af7_KGnOL6gpq8ILBSZMcPxuDGrn=
+JTy7O96LqcZvi7OivWxsD3zygLw3zHBbJDtHCZeUA-DyKv6U34Nswd401npJ8zscdhHQSMV-5v8=
+w7M1dLg~~" style=3D"line-height: 120%;cursor: pointer;text-decoration: none=
+;"> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p=
+ style=3D"margin: 0; font-size: 18px;line-height: 120%;cursor: pointer;text=
+-decoration: none;color: #000;"> <strong>Hermanos Guti=C3=A9rrez with the C=
+olorado Symphony</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-h=
+eight: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height=
+: 120%;cursor: pointer;text-decoration: none;color: #000;"> <strong>Thursda=
+y, June 3</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-height: =
+120%;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height: 120%;=
+cursor: pointer;text-decoration: none;color: #000;"> <br>Venue Presale: Thu=
+rsday, December 3 at 10 AM<br>Password: <b>HARMONY</b><br><br>On Sale: Frid=
+ay, December 4 at 10 AM </p> </a> </div> </td> </tr> </tbody> </table> <tab=
+le role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"=
+ border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:=
+0;" align=3D"center"> <div style=3D"text-align: center"> <a href=3D"https:/=
+/click.h.redrocksonline.com/f/a/p9jUZcAIYY1DIQPW8l9gWA~~/AAJOsRA~/hzhOF6tLi=
+kkBwVS8-M6VCtmtdgCKJg32bwNqb4rhLX0-crTPLB3LjclVHALK6SwfnLCETspCg3RcxscKkRDJ=
+4NKkiVdXtGT1xZgiySWzcdYbWj0tAS3EciEpLQtgIwR_Ifqk116Klme3W7ug26ViOdLGr4xTJ8h=
+cljhokwxclkfdrMTmS-5ouNpizvZcatd90tspdSC6olNHOK6NCjisJaxlZbOt1Z4itYy_Bmw_kp=
+syEZ5_C6rGQAlTG05ZJ-l8NcXQ9dTBq5wM05LxQWCpZLAyzt0ATQ_Kf8ukQfSQHhVQNF10O3p1z=
+M22EpkQ9mGiqpILMdSt3vWmfQUSKD5h2SnrRdJ8yVFK01G88kL0-QeSdtY3-43lQH2n8shxQ39O=
+IjA_CKnJeyfzzL5l8TURJadvIBF7dFRWeTs9oG1Dp5tenk8Epku9golLLidWC11IeemdmGZzM6n=
+27tDLagEFSw~~" target=3D"_blank" style=3D"display: inline-block;text-decora=
+tion: none;-webkit-text-size-adjust: none;text-align: center;color: #FFF;ba=
+ckground-color: #b84405;border-radius: 3px;-webkit-border-radius: 3px;-moz-=
+border-radius: 3px;width: auto;padding: 10px 18px;font-family: inherit;mso-=
+border-alt: none;border-top-width: 0px;border-top-style: solid;border-top-c=
+olor: #000;border-left-width: 0px;border-left-style: solid;border-left-colo=
+r: #000;border-right-width: 0px;border-right-style: solid;border-right-colo=
+r: #000;border-bottom-width: 0px;border-bottom-style: solid;border-bottom-c=
+olor: #000;"> <span style=3D"font-family: inherit;line-height:120%;"> <span=
+ style=3D"font-size: 16px;line-height: 120%;color: #FFF">BUY TICKETS</span>=
+ </span> </a> </div> </td> </tr> </tbody> </table> </td> </tr> </tbody> </t=
+able> </td> </tr> </tbody> </table> </td> </tr> </tbody></table><table styl=
+e=3D"font-family:helvetica,sans-serif;" role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-famil=
+y:helvetica,sans-serif;" align=3D"left"> <table role=3D"presentation" aria-=
+label=3D"divider" align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse;table-layout: fi=
+xed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-=
+align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%"> <tbo=
+dy> <tr style=3D"vertical-align: top"> <td style=3D"word-break: break-word;=
+border-collapse: collapse !important;vertical-align: top;border-top: 1px so=
+lid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height-rule: exactly;-=
+ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">  </td> </tr> </t=
+body> </table> </td> </tr> </tbody></table><table style=3D"font-family:helv=
+etica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:brea=
+k-word;word-break:break-word;padding:10px 0px;font-family:helvetica,sans-se=
+rif;" align=3D"left"> <table role=3D"presentation" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow=
+-wrap:break-word;word-break:break-word;padding:10px;" align=3D"center"> <ta=
+ble width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody=
+> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"=
+> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;pa=
+dding:0px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;pad=
+ding-left: 0px;" align=3D"center"> <a href=3D"https://click.h.redrocksonlin=
+e.com/f/a/kDrS3YVVNJ2nCoVEu3Ccxg~~/AAJOsRA~/2HOx0GVMn0Y2YwxMP1N10r7k2F3Bpjd=
+WByoW1XW_RaD5v_grVA-yb60uhsqIFpx0tVg6eSoajylivECVnqT4ubBV1I05N4ju6EoaSOuJGu=
+nk522Tq7_KoEQ9E5aiD2oNfFT5Yfuz12LDiVAsdXR3axHavwGOR3m-yH89M2rot3tzQq8GQYDJ3=
+CLKexVvOAUx0lyWUVkIvDliPAaOc0OiNKYPnInx6AJcd9XZLVfslVur2X6-6jBdrFOfgerOc6xE=
+bwT7kBhj0a9NIa7t0wYqZeN-QZ52yk72L7U5EqwIDxlIUxRMTI1k4KVpSeyUKmf3sZ4C25J70px=
+8jEVKlYNsUVg9Lf5p-loWhCqxY8M6vXriyIVPdMukiq8xoQcikBKlCdOpibiONOR6Ct_WmpCV1o=
+OiyYbySs8moHi7cFYgv4TkciCSQobyDOSS2InfFzeq" style=3D"cursor: pointer;"> <im=
+g align=3D"center" border=3D"0" width=3D"620" src=3D"https://i.hive-cdn.com=
+/fetch/s--UXTPkQaL--/c_limit,w_1100/https://images.discovery-prod.axs.com/2=
+026/11/jackson-browne-tickets_06-08-27_17_6b0dd88901a56.png" alt=3D"Jackson=
+ Browne" title=3D"Jackson Browne" style=3D"outline: none;text-decoration: n=
+one;-ms-interpolation-mode: bicubic;clear: both;display: block !important;b=
+order: none;height: auto;float: none;width: auto;max-width: 100%;" class=3D=
+"fullwidth"> </a> </td> </tr> </tbody> </table> </td> </tr> </tbody> </tabl=
+e> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> <table role=
+=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:break=
+-word;padding:10px;" align=3D"center"> <table width=3D"100%" cellpadding=3D=
+"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right=
+: 0px;padding-left: 0px;" align=3D"center"> <table role=3D"presentation" ce=
+llpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr>=
+ <td style=3D"overflow-wrap: break-word;padding:0 0 20px 0;" align=3D"cente=
+r"> <div style=3D"line-height: 120%;text-align: center;font-family: inherit=
+;"> <a href=3D"https://click.h.redrocksonline.com/f/a/_XRA0Uj3Nt22Wz70-PiRr=
+A~~/AAJOsRA~/86PBYqxI2DudRGceLlRLVJidA9NUubnBDa9ymqMRJjMZmflAIMAELp5IDUnDPu=
+eoslk5I3yE9nsq49-jluUUhYL00nSpAZsqlt2baKgYhudEoPIeV9aSfP2UQCxCZZt_buLPuOh0N=
+ADLja_i5NVoh5LpgF_ELWrh3BtnfiAZj0Aqc9z-ylt4HhTqqjAbW77Gj-KNmUrmmcmUxWAKpGHc=
+7zz_sP0AJZTOgzYLxZeK_r39UL4F81OZNxel5NM7LSEb01IHYz-Akk-qJfvqe7HFCLRpfQNp_9v=
+ajF8FAnLYfzk90qSFt-FyZqy9uEHHgmmeaXhBN9l8QNXHc84VMHR8eXqiTDLZRJqaKq1M8O9zQO=
+NGVR6028WpOgNiUeOyis3yaMA8kqTrOomkQ8CUGNSB4yDpvq6db52DoBMonTcnEZG28yIrVm_Fl=
+VGvrncR63Qn" style=3D"line-height: 120%;cursor: pointer;text-decoration: no=
+ne;"> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> =
+<p style=3D"margin: 0; font-size: 18px;line-height: 120%;cursor: pointer;te=
+xt-decoration: none;color: #000;"> <strong>Jackson Browne</strong> </p> <p =
+style=3D"margin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=
+=3D"margin: 0; font-size: 14px;line-height: 120%;cursor: pointer;text-decor=
+ation: none;color: #000;"> <strong>Tuesday, June 8</strong> </p> <p style=
+=3D"margin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"ma=
+rgin: 0; font-size: 14px;line-height: 120%;cursor: pointer;text-decoration:=
+ none;color: #000;"> <br>Venue Presale: Thursday, December 3 at 10 AM<br>Pa=
+ssword: <b>ONEMPTY</b><br><br>On Sale: Friday, December 4 at 10 AM </p> </a=
+> </div> </td> </tr> </tbody> </table> <table role=3D"presentation" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td =
+style=3D"overflow-wrap: break-word;padding:0;" align=3D"center"> <div style=
+=3D"text-align: center"> <a href=3D"https://click.h.redrocksonline.com/f/a/=
+2Ncsl4r95YGnli2T2w4-5g~~/AAJOsRA~/IPDa3N1crG3WZA8uiF_Uhz6kGaCYchogsAlr9j1-4=
+BMBm-F9FIDOLy0QB-VIfhNjwxQ8jSlPrIdGpTfNJyJ9oVfj7x5oKvAhst6HfGfILbvSJBsjDEut=
+TuuHuDQUymJbZBgV4yM1sF2Ole22dRfzuWL4vy_Wm_OUEmCr5oUXUMH9njv-3yEJ3UUoITZMlCC=
+fwfeoTKiBsFDbMx3QOVclHY9mzCpq8CerIjCeIzxWJQAqR7DKjKzXjshg5eTyH22oBC5UiKJJw5=
+-PEO3xyAdvrtdFCWcwWSFABeKlbvg_1HwnAcA4FYS0f0HGm2q_a0ZjhWk8gU5jX-aUMQkjHkYY7=
+xGPWAVgcVZeVWFaDS_BtCkW3p5mPp3IfbZmHKs5GTsK1J3geF5sMPaaBOyWCTWGQV8ZjioBfAEU=
+aAVW1xWZ2ZhWZHZg9bN61t906bTFL8Qv" target=3D"_blank" style=3D"display: inlin=
+e-block;text-decoration: none;-webkit-text-size-adjust: none;text-align: ce=
+nter;color: #FFF;background-color: #b84405;border-radius: 3px;-webkit-borde=
+r-radius: 3px;-moz-border-radius: 3px;width: auto;padding: 10px 18px;font-f=
+amily: inherit;mso-border-alt: none;border-top-width: 0px;border-top-style:=
+ solid;border-top-color: #000;border-left-width: 0px;border-left-style: sol=
+id;border-left-color: #000;border-right-width: 0px;border-right-style: soli=
+d;border-right-color: #000;border-bottom-width: 0px;border-bottom-style: so=
+lid;border-bottom-color: #000;"> <span style=3D"font-family: inherit;line-h=
+eight:120%;"> <span style=3D"font-size: 16px;line-height: 120%;color: #FFF"=
+>BUY TICKETS</span> </span> </a> </div> </td> </tr> </tbody> </table> </td>=
+ </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody>=
+</table><table style=3D"font-family:helvetica,sans-serif;" role=3D"presenta=
+tion" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbo=
+dy> <tr> <td style=3D"overflow-wrap:break-word;word-break:break-word;paddin=
+g:10px;font-family:helvetica,sans-serif;" align=3D"left"> <table role=3D"pr=
+esentation" aria-label=3D"divider" align=3D"center" border=3D"0" cellpaddin=
+g=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse=
+;table-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspa=
+ce: 0pt;vertical-align: top;-ms-text-size-adjust: 100%;-webkit-text-size-ad=
+just: 100%"> <tbody> <tr style=3D"vertical-align: top"> <td style=3D"word-b=
+reak: break-word;border-collapse: collapse !important;vertical-align: top;b=
+order-top: 1px solid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-heigh=
+t-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">=
+  </td> </tr> </tbody> </table> </td> </tr> </tbody></table><table style=3D=
+"font-family:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"o=
+verflow-wrap:break-word;word-break:break-word;padding:10px 0px;font-family:=
+helvetica,sans-serif;" align=3D"left"> <table role=3D"presentation" cellpad=
+ding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td =
+style=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;" alig=
+n=3D"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bor=
+der=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;"=
+ align=3D"center"> <table role=3D"presentation" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wr=
+ap: break-word;padding:0px;" align=3D"center"> <table width=3D"100%" cellpa=
+dding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"paddi=
+ng-right: 0px;padding-left: 0px;" align=3D"center"> <a href=3D"https://clic=
+k.h.redrocksonline.com/f/a/PoVCzsrU9eyfuL7qlqxDsQ~~/AAJOsRA~/2oCDAgjIUMgkSD=
+C935FBHICPiOm96GX8jjXc70e1_sAUAr81bzXFT22kgvoI8GbbvxGFpWNuS4qah9JAL6UToiAZ6=
+jODr1VLGN1jz29xFyTSL87n0MrtEuSoq_EmC7WhSFUlGBl2McjDQE5YabBj6qtdm4q_EpfZkaPL=
+uwOCzujPUFIbLwGb1w7pKMlbtPxDyWDliB73wihGbhw_wet9XFBbHbOF3fclK_kgV13Vis7gYb4=
+q-qOkyK7KwDgvL7IklFBQgRXiBhZ_sA6M3EmDgjHz3qWLZpqtC7ZZSQzGEKoeCEYF0qeBG45qV2=
+iSAyw3Jae6uGPSLoFruEP0v11QJaJVHB3N8fFnwOHTtWqwe9dUFdp352dZ4EZihGohWmr0XM3iS=
+dQkHxVZ9AVVIkTDw-O1RIXX8hIkh3sG8jeV90vuQ7uM6hpDkzYoVefqHFGB" style=3D"curso=
+r: pointer;"> <img align=3D"center" border=3D"0" width=3D"620" src=3D"https=
+://i.hive-cdn.com/fetch/s--zr1uJHQd--/c_limit,w_1100/https://images.discove=
+ry-prod.axs.com/2026/12/heilung-tickets_06-13-27_17_6b0e1774501cf.png" alt=
+=3D"Heilung" title=3D"Heilung" style=3D"outline: none;text-decoration: none=
+;-ms-interpolation-mode: bicubic;clear: both;display: block !important;bord=
+er: none;height: auto;float: none;width: auto;max-width: 100%;" class=3D"fu=
+llwidth"> </a> </td> </tr> </tbody> </table> </td> </tr> </tbody> </table> =
+</td> </tr> </tbody> </table> </td> </tr> </tbody> </table> <table role=3D"=
+presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"=
+0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:break-wor=
+d;padding:10px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" =
+cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0p=
+x;padding-left: 0px;" align=3D"center"> <table role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td=
+ style=3D"overflow-wrap: break-word;padding:0 0 20px 0;" align=3D"center"> =
+<div style=3D"line-height: 120%;text-align: center;font-family: inherit;"> =
+<a href=3D"https://click.h.redrocksonline.com/f/a/3sYGxNZzatREp9RqbyAu6w~~/=
+AAJOsRA~/dj_Knj7OqpQ5mwg7Kn5FA2-6c8g36bu5WNkKUC7ykD7G9aXJlJWEdYKc0zpZjMIFSU=
+WOV4OIpGAZWMINUvs67rpivos-t2HJW0VCyZWYukQKv15yyFI5pXtDQJZXO1RtdWcdoUMYrdfNK=
+8j9pEPizzwcah87dpqTEPWAzyYFXy2dK_PVxchZCIqQsEONezTJzD_El8NAda2xb19dyvOtBKRi=
+yjHcArPwaYJa2HYHhmMOB_gC_I9KE9kwDV0Y_l3lQIOR8mKV5wK8Yl1Cca3SLkPdgQl2Q7346ic=
+eTh7U6ZHquF1OiUvNSxpXsqoMcG_xrpsybDqGskdyTYX-O97VQn3hBPvaGNhCcbVBmpg_WKL7jf=
+q8bsoedQJ6tzjatQcTiedrnSx2lIjJ_Ld7e879BZEFv3rM7REGQeBuUykm506YNmS75Yi6e2UCg=
+xortjPj" style=3D"line-height: 120%;cursor: pointer;text-decoration: none;"=
+> <p style=3D"margin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p s=
+tyle=3D"margin: 0; font-size: 18px;line-height: 120%;cursor: pointer;text-d=
+ecoration: none;color: #000;"> <strong>Heilung</strong> </p> <p style=3D"ma=
+rgin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: =
+0; font-size: 14px;line-height: 120%;cursor: pointer;text-decoration: none;=
+color: #000;"> <strong>Sunday, June 13</strong> </p> <p style=3D"margin: 0;=
+ font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-=
+size: 14px;line-height: 120%;cursor: pointer;text-decoration: none;color: #=
+000;"> <br>Venue Presale: Thursday, December 3 at 10 AM<br>Password: <b>HEI=
+LUNGCO</b><br><br>On Sale: Friday, December 4 at 10 AM </p> </a> </div> </t=
+d> </tr> </tbody> </table> <table role=3D"presentation" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"ove=
+rflow-wrap: break-word;padding:0;" align=3D"center"> <div style=3D"text-ali=
+gn: center"> <a href=3D"https://click.h.redrocksonline.com/f/a/3MOQtGbFtpEW=
+MZbWxpAYvA~~/AAJOsRA~/PmQ1gZePX1CdxMbEyADiiBPja1H7u1DdEv74h2Q040w-8MHLXrlCU=
+Ec9UsfXM9gN1LLByQci_Er7qBdOcXnxenVNvIulNl_ISpqxJYcYJVrDWZN59IT3zANo4Zas9aM6=
+tJG7RFu76mrLllxPXUofY3F6_s-OqBU85U80lrei0ySrVR1q7ClPfB8woOaHto4tZK24hWmqSMR=
+Qz7oN4miHV97FXjRcG5eR-e9-6va3zMsZuucwRQkDU4Mm15TCWesW72Xcvlio6CIc162KN-QiXO=
+9-7OhVYwEMNL38luyWXcpFUg7c5l9Z0Y7x-_XiXjhaBYfy2-L-awl_byugjYvRAz6wsbT_YxTFd=
+ui9xt1hvytNWXUazQurBIa5UMVjsKLJdvwiH5Qv8BYGjcbGIeaLNw1OiL308VOLIXTthRqdkXlQ=
+aVBkY6buQiDvBrVdrg82" target=3D"_blank" style=3D"display: inline-block;text=
+-decoration: none;-webkit-text-size-adjust: none;text-align: center;color: =
+#FFF;background-color: #b84405;border-radius: 3px;-webkit-border-radius: 3p=
+x;-moz-border-radius: 3px;width: auto;padding: 10px 18px;font-family: inher=
+it;mso-border-alt: none;border-top-width: 0px;border-top-style: solid;borde=
+r-top-color: #000;border-left-width: 0px;border-left-style: solid;border-le=
+ft-color: #000;border-right-width: 0px;border-right-style: solid;border-rig=
+ht-color: #000;border-bottom-width: 0px;border-bottom-style: solid;border-b=
+ottom-color: #000;"> <span style=3D"font-family: inherit;line-height:120%;"=
+> <span style=3D"font-size: 16px;line-height: 120%;color: #FFF">BUY TICKETS=
+</span> </span> </a> </div> </td> </tr> </tbody> </table> </td> </tr> </tbo=
+dy> </table> </td> </tr> </tbody> </table> </td> </tr> </tbody></table><tab=
+le style=3D"font-family:helvetica,sans-serif;" role=3D"presentation" cellpa=
+dding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td=
+ style=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-=
+family:helvetica,sans-serif;" align=3D"left"> <table role=3D"presentation" =
+aria-label=3D"divider" align=3D"center" border=3D"0" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"100%" style=3D"border-collapse: collapse;table-layou=
+t: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vert=
+ical-align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">=
+ <tbody> <tr style=3D"vertical-align: top"> <td style=3D"word-break: break-=
+word;border-collapse: collapse !important;vertical-align: top;border-top: 1=
+px solid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height-rule: exac=
+tly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">  </td> </tr=
+> </tbody> </table> </td> </tr> </tbody></table><table style=3D"font-family=
+:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap=
+:break-word;word-break:break-word;padding:10px 0px;font-family:helvetica,sa=
+ns-serif;" align=3D"left"> <table role=3D"presentation" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"ove=
+rflow-wrap:break-word;word-break:break-word;padding:10px;" align=3D"center"=
+> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <=
+tbody> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" align=3D"ce=
+nter"> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" wid=
+th=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-wo=
+rd;padding:0px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" =
+cellspacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0p=
+x;padding-left: 0px;" align=3D"center"> <a href=3D"https://click.h.redrocks=
+online.com/f/a/UNqYIbSNMWq9n6f4NK1aHQ~~/AAJOsRA~/JpliPMhpZV88wLGPgzSBQk-JNJ=
+LagkCvAIKIwAly7sYHB6KUR-YYjKsDftNGHq3j0zWxXNhRLgGTOdK-N8GjxQdRt1gcR9Eq-jkbJ=
+Txi_SPsHWb2wWLWiB77ktjI5M0Y69CqPnruiLAt6PR-2nj91VY0a_sy6Ew9cixsB3p1GfZY9Bax=
+niG2xtYWVfmNClU26ofpEfoa76D6oZuk_bqcSvKusm73Z6B9_aAmfklyIzN5PgGvxNtfHMkCo8F=
+_67v0_rRgvsSzgTQu6-2NE9TEaLA9r2ob_qwGjumH907W1f_LSj0ZRxFBGYraQqcX_fzP7i4VlI=
+O3ARTeWolTiukmn-3AF_bUluh0LWO841toSL-kWte2pwjNVynkJ6NJi6bLFdpOC_PKMOPuCAEgb=
+_eXIZFX0pNC9fAxTgbMP7t7BJ3E4AAUgfqjnOF5iSswpt1jTNhncWxUfMKOVrFGUS3dHA~~" st=
+yle=3D"cursor: pointer;"> <img align=3D"center" border=3D"0" width=3D"620" =
+src=3D"https://i.hive-cdn.com/fetch/s--Sf4Egp4w--/c_limit,w_1100/https://im=
+ages.discovery-prod.axs.com/2026/12/uploadedimage_6b103bfac05c2.jpg" alt=3D=
+"Cross Canadian Ragweed" title=3D"Cross Canadian Ragweed" style=3D"outline:=
+ none;text-decoration: none;-ms-interpolation-mode: bicubic;clear: both;dis=
+play: block !important;border: none;height: auto;float: none;width: auto;ma=
+x-width: 100%;" class=3D"fullwidth"> </a> </td> </tr> </tbody> </table> </t=
+d> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tbod=
+y> </table> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:brea=
+k-word;word-break:break-word;padding:10px;" align=3D"center"> <table width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody> <tr> <t=
+d style=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"> <table =
+role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" bo=
+rder=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding:0 0=
+ 20px 0;" align=3D"center"> <div style=3D"line-height: 120%;text-align: cen=
+ter;font-family: inherit;"> <a href=3D"https://click.h.redrocksonline.com/f=
+/a/E16M2ZlcZJEs-y-8Gf9Q_g~~/AAJOsRA~/p1BCAYkf-3b5U9dAVyYJk2WuPK6q-h8CeYH5nb=
+uPEQHKFtst8MFrd25VVONnUhr7EQMaHX7BzuGZ7KNYQrileb6ItfHnYG0S7czoDzEnjRwkXoeHZ=
+ZgqkAI9MYfrk7-Pkns_3XJefYcXS4EOmbjgEAas2mXbCyAqohlqIJX9J2hl2dMUm9bbN8qvqgI6=
+dLD8Gc-aFAyc4GkkoOMTlrXmDiToXdeQYdeHviZDjYWvSGutJ-w9y8c9S45ysTXIMzB33LaF-Nk=
+2VqCe-sdbIUuIK8QJWAFH-1nsq8TUoSEBdwSVbods0lVCBFgCaKo2jehvuCy578yFtI51GiLPb4=
+j07gqC1f3_LqZhT9vZoARDvtuf9dnMLAEQhysOJaomLzX535HfEcR0zQLNO8_wWf2PJ4j7ZXGcP=
+Sbq6W3eczQYa5P3cqbNlk4t_zKA8ZlouUHi3NiacV5sgAGmkdjBCzBi_g~~" style=3D"line-=
+height: 120%;cursor: pointer;text-decoration: none;"> <p style=3D"margin: 0=
+; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; font=
+-size: 18px;line-height: 120%;cursor: pointer;text-decoration: none;color: =
+#000;"> <strong>Cross Canadian Ragweed</strong> </p> <p style=3D"margin: 0;=
+ font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; font-=
+size: 14px;line-height: 120%;cursor: pointer;text-decoration: none;color: #=
+000;"> <strong>with Reckless Kelly, Micky and the Motorcars<br>Saturday, Ju=
+ly 24</strong> </p> <p style=3D"margin: 0; font-size: 4px;line-height: 120%=
+;">&nbsp;</p> <p style=3D"margin: 0; font-size: 14px;line-height: 120%;curs=
+or: pointer;text-decoration: none;color: #000;"> <br>Venue Presale: Thursda=
+y, December 3 at 10 AM<br>Password: <b>RAGWEEDROCKS</b><br><br>On Sale: Fri=
+day, December 4 at 10 AM </p> </a> </div> </td> </tr> </tbody> </table> <ta=
+ble role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding=
+:0;" align=3D"center"> <div style=3D"text-align: center"> <a href=3D"https:=
+//click.h.redrocksonline.com/f/a/GjUK4qd4snEtbmZ8bfDeIg~~/AAJOsRA~/0Tk_Wyq0=
+nhSECeVDjwD2ZpdeNAqXYgYCHlq9oeo6elumNUcXNXwR5_LJ2DNqurYv1QVqoKCR5dyaw3t7Qg0=
+Ucs0aWj6yQUCQsKhaIjeJsvvNoLxK145PTe1HOmfn3Ygr0L5l5P9ns7YBRI4otZ9oGAFsyZv-3J=
+EdDRcPIDcZ1qyS6ohSp4dhXRFSGTGFAN0SzAEIu5BwBCm99v0iYHA7AX7v_BOx6ZT7iYL5X5q09=
+yYKIZCEqULhTikqT1lRybytaSLuer9CDfZhhRV03Oc7ffZGAGJmro2jRC8be0f23OQpxN-9juL8=
+vYEzU5vFlrkTdkjhFM-sLNElSjS9jjIx9I0yxSEzm0YC41dVIN_Ud8bA7ORYAt6B37HdMLKImrp=
+9vNGj4lDkmVJbIzVEV9vTYOrsx2MYoYyoeTOZY-YqxFFeQOwvNyZ3tatv_C3LfBYfiznT4oE5YQ=
+4u02aiecXJMw~~" target=3D"_blank" style=3D"display: inline-block;text-decor=
+ation: none;-webkit-text-size-adjust: none;text-align: center;color: #FFF;b=
+ackground-color: #b84405;border-radius: 3px;-webkit-border-radius: 3px;-moz=
+-border-radius: 3px;width: auto;padding: 10px 18px;font-family: inherit;mso=
+-border-alt: none;border-top-width: 0px;border-top-style: solid;border-top-=
+color: #000;border-left-width: 0px;border-left-style: solid;border-left-col=
+or: #000;border-right-width: 0px;border-right-style: solid;border-right-col=
+or: #000;border-bottom-width: 0px;border-bottom-style: solid;border-bottom-=
+color: #000;"> <span style=3D"font-family: inherit;line-height:120%;"> <spa=
+n style=3D"font-size: 16px;line-height: 120%;color: #FFF">BUY TICKETS</span=
+> </span> </a> </div> </td> </tr> </tbody> </table> </td> </tr> </tbody> </=
+table> </td> </tr> </tbody> </table> </td> </tr> </tbody></table><table sty=
+le=3D"font-family:helvetica,sans-serif;" role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-famil=
+y:helvetica,sans-serif;" align=3D"left"> <table role=3D"presentation" aria-=
+label=3D"divider" align=3D"center" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"border-collapse: collapse;table-layout: fi=
+xed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-=
+align: top;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%"> <tbo=
+dy> <tr style=3D"vertical-align: top"> <td style=3D"word-break: break-word;=
+border-collapse: collapse !important;vertical-align: top;border-top: 1px so=
+lid #BBBBBB;font-size: 0px;line-height: 0px;mso-line-height-rule: exactly;-=
+ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%">  </td> </tr> </t=
+body> </table> </td> </tr> </tbody></table><table style=3D"font-family:helv=
+etica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:brea=
+k-word;word-break:break-word;padding:10px 0px;font-family:helvetica,sans-se=
+rif;" align=3D"left"> <table role=3D"presentation" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow=
+-wrap:break-word;word-break:break-word;padding:10px;" align=3D"center"> <ta=
+ble width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody=
+> <tr> <td style=3D"padding-right: 0px;padding-left: 0px;" align=3D"center"=
+> <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;pa=
+dding:0px;" align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cells=
+pacing=3D"0" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;pad=
+ding-left: 0px;" align=3D"center"> <a href=3D"https://click.h.redrocksonlin=
+e.com/f/a/FJgGw7cSDFvWQFl8jBJ63A~~/AAJOsRA~/eDGJEWatNpY-t2l1bbcpzs_i8n7mBTz=
+g27SSSud8pQ2uaLsnq7WMnNbyMzjk6xoqdW7oFwrQRNi3bJ3Qee1wk7XxlqKbkOoDv4sKM1HmcA=
+grk5jlLRw_7NVlYngGdu82Pj58SFzOfVcJqHE3At1HEh5qVs1KS_r2EHLa51jNA-b5O1pv7bx0N=
+__jg1rOhoVedJOuccaIQrlVRkiMbvTKkG3rVC87Z3ZR46gou9rGa97cnAJHtzeEGScIJ6bdgwCS=
+6UULmjfXk2vQga7fSADJp_TEjyiZI5EoKV57hYikpLtEAu92z407PbDU-6xldgQ54ig6msDTj9J=
+kNvwRHhggMBhFpFMoVrmPBo9cLCmTiORLG87ssScjhBlCH9_-9FgwYM19jWb59WkGJW_35-ityq=
+q4Rh7KUQWGqSaGXli2lQyP_nOfE-aq1zvmwEBGrfa5" style=3D"cursor: pointer;"> <im=
+g align=3D"center" border=3D"0" width=3D"620" src=3D"https://i.hive-cdn.com=
+/fetch/s--qgcToacD--/c_limit,w_1100/https://images.discovery-prod.axs.com/2=
+026/10/uploadedimage_6ac54bb21d424.jpg" alt=3D"Get The Led Out" title=3D"Ge=
+t The Led Out" style=3D"outline: none;text-decoration: none;-ms-interpolati=
+on-mode: bicubic;clear: both;display: block !important;border: none;height:=
+ auto;float: none;width: auto;max-width: 100%;" class=3D"fullwidth"> </a> <=
+/td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </tb=
+ody> </table> </td> </tr> </tbody> </table> <table role=3D"presentation" ce=
+llpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr>=
+ <td style=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;"=
+ align=3D"center"> <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0"> <tbody> <tr> <td style=3D"padding-right: 0px;padding-left: =
+0px;" align=3D"center"> <table role=3D"presentation" cellpadding=3D"0" cell=
+spacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overfl=
+ow-wrap: break-word;padding:0 0 20px 0;" align=3D"center"> <div style=3D"li=
+ne-height: 120%;text-align: center;font-family: inherit;"> <a href=3D"https=
+://click.h.redrocksonline.com/f/a/t764MoN16t3M3tAnP3JdcA~~/AAJOsRA~/O2_hWPh=
+Jjd2_s6qzt7C0l9dperlw7S0Qn0gxT7vKjuJKqlb8NRAHjjmYSA6VQmrWdnOA5LbwifeR87oJVb=
+lW06RduvqK3pr6Mo2BA7doFUOPgP41l5fhQoA5tSRp0zW0Chcu7CQn9KoFUc-S1hM6cXUkDqspw=
+tJH2BAxbWc8ugr6zX_2IGmDiOM-vDc5Lv4TUFHO3SJtisIta9zx1Uwps4epsOCwqTTmOb9lQfkZ=
+MselqXCr6VD4QN2gmSf5WLVy0ZftktpF3PbSXlqT6dvQrddP6itigL5_bzWL7MmxUGCH7eIEkuV=
+kRKlYW7WfCEIvwSPa8ArQdfKRtzHHayd8V-7e81BjnpAZtIHgWcAKUulh09FzTNdNzUdWOGBBPv=
+kqxaXd9mInwtEo5EDArPl3IKaEJahH8GgUC7N7-IZbek-F2z5PvfUSpOT4AWxSAgyL" style=
+=3D"line-height: 120%;cursor: pointer;text-decoration: none;"> <p style=3D"=
+margin: 0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin=
+: 0; font-size: 18px;line-height: 120%;cursor: pointer;text-decoration: non=
+e;color: #000;"> <strong>Get The Led Out</strong> </p> <p style=3D"margin: =
+0; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; fon=
+t-size: 14px;line-height: 120%;cursor: pointer;text-decoration: none;color:=
+ #000;"> <strong>Thursday, September 16</strong> </p> <p style=3D"margin: 0=
+; font-size: 4px;line-height: 120%;">&nbsp;</p> <p style=3D"margin: 0; font=
+-size: 14px;line-height: 120%;cursor: pointer;text-decoration: none;color: =
+#000;"> <br>Venue Presale: NOW<br>Password: <b>GTLO</b><br><br>On Sale: Fri=
+day, December 4 at 10 AM </p> </a> </div> </td> </tr> </tbody> </table> <ta=
+ble role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap: break-word;padding=
+:0;" align=3D"center"> <div style=3D"text-align: center"> <a href=3D"https:=
+//click.h.redrocksonline.com/f/a/xyRPyhm_UP1AztcFpxXrww~~/AAJOsRA~/z71LhHNj=
+NZCFbfCVQVw0zkYXGuD-G7fC_kXmqHk01K05gJZnZOgeeDbAUAmUg0lAwEIPKoLj6L3utvQT9t5=
+Mm1KoyNCqY-Dz5JAFuY1kjSpB5tfb9anP8yBJKMs1vsYGh9Fn9yZN9nco3ou4sUFlT1e6Jaak9s=
+FkmE6dPIRHrKdsk0Nw2-dGUnJBn3llw2vSLj2HxgGdAIFbCAoRoatkm9tH420-xjtgsZ9RyAudS=
+Pb8XrlVaFYjmn6RWWdVwj2M1jrsZFBdZy0cc421724tVoCVyC-LeIfcrmJ4tDOI821-HNr-0G-v=
+mhXpuTCVaYPgJM4ZF3AXWCqquz___Guf_McLrQIzAi3QPiIUFh2EPjzdJb11EFoNe7rCxBjp_LH=
+sjvZSa-BXsuj1LMLdASzjdzO1oBTXO3yhmZTijM2bNwXZT9HvOa_QVhma4Vmg35lq" target=
+=3D"_blank" style=3D"display: inline-block;text-decoration: none;-webkit-te=
+xt-size-adjust: none;text-align: center;color: #FFF;background-color: #b844=
+05;border-radius: 3px;-webkit-border-radius: 3px;-moz-border-radius: 3px;wi=
+dth: auto;padding: 10px 18px;font-family: inherit;mso-border-alt: none;bord=
+er-top-width: 0px;border-top-style: solid;border-top-color: #000;border-lef=
+t-width: 0px;border-left-style: solid;border-left-color: #000;border-right-=
+width: 0px;border-right-style: solid;border-right-color: #000;border-bottom=
+-width: 0px;border-bottom-style: solid;border-bottom-color: #000;"> <span s=
+tyle=3D"font-family: inherit;line-height:120%;"> <span style=3D"font-size: =
+16px;line-height: 120%;color: #FFF">BUY TICKETS</span> </span> </a> </div> =
+</td> </tr> </tbody> </table> </td> </tr> </tbody> </table> </td> </tr> </t=
+body> </table> </td> </tr> </tbody></table> </div> </div></div>  </div> </d=
+iv></div><div class=3D"u-row-container" style=3D"padding: 0px;background-co=
+lor: #f4f2eb;"> <div class=3D"u-row" style=3D"margin: 0 auto;min-width: 320=
+px;max-width: 640px;overflow-wrap: break-word;word-wrap: break-word;word-br=
+eak: break-word;background-color: transparent;"> <div style=3D"border-colla=
+pse: collapse;display: table;width: 100%;height: 100%;background-color: tra=
+nsparent;">  <div class=3D"u-col u-col-100" style=3D"max-width: 320px;min-w=
+idth: 640px;display: table-cell;vertical-align: top;"> <div style=3D"backgr=
+ound-color: #ffffff;height: 100%;width: 100% !important;border-radius: 0px;=
+-webkit-border-radius: 0px; -moz-border-radius: 0px;"> <div style=3D"box-si=
+zing: border-box; height: 100%; padding: 0px;border-top: 0px solid transpar=
+ent;border-left: 0px solid transparent;border-right: 0px solid transparent;=
+border-bottom: 0px solid transparent;border-radius: 0px;-webkit-border-radi=
+us: 0px; -moz-border-radius: 0px;"> <table style=3D"font-family:helvetica,s=
+ans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;=
+word-break:break-word;padding:10px;font-family:helvetica,sans-serif;" align=
+=3D"left"> <table role=3D"presentation" aria-label=3D"divider" align=3D"cen=
+ter" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"border-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-tab=
+le-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;-ms-text-size-adju=
+st: 100%;-webkit-text-size-adjust: 100%"> <tbody> <tr style=3D"vertical-ali=
+gn: top"> <td style=3D"word-break: break-word;border-collapse: collapse !im=
+portant;vertical-align: top;border-top: 1px solid #BBBBBB;font-size: 0px;li=
+ne-height: 0px;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-we=
+bkit-text-size-adjust: 100%">  </td> </tr> </tbody> </table> </td> </tr> </=
+tbody></table><table id=3D"u_content_image_20" style=3D"font-family:helveti=
+ca,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-w=
+ord;word-break:break-word;padding:10px;font-family:helvetica,sans-serif;" a=
+lign=3D"left"> <table role=3D"presentation" width=3D"100%" cellpadding=3D"0=
+" cellspacing=3D"0" border=3D"0"> <tbody><tr> <td style=3D"padding-right: 0=
+px;padding-left: 0px;" align=3D"center"> <a href=3D"https://click.h.redrock=
+sonline.com/f/a/6456ZDFcrc1cIWiSz0quUA~~/AAJOsRA~/AMepoDrzTXM-WH0U_F65WMV7T=
+Ejai6p6jwfVxwMDee4r3rs_EIjML5fKVfsU3xGOyFv-FtirRFVU3QDpbWqS_Ouj1icNATiT6cqQ=
+eoLysXToMWKBdtCNCg-oUtV1lyVzmyboDef6nXiNYvCLwpPTwJ7rEIA2imnoWFUJIJ9YcUVC3ps=
+wxV46GAXiBHfKbR-8SNIoEc_ASYyfvMrAgdJsnSj_EraLd0bawndUDCcyIsAs_HSqb0vN9VQmiW=
+ucVI0sBoguK0gqQZgTNI9BpjuKH75CVCoPcqU3U_S18xr7f6NmmC2sTS-c6vgyPygcJ5A2nxjU1=
+sfhgBqFdd9hMbUalihSJMxgbQXKTCnW6ZtgL8RN7AAyWIYkj7tV-uShY01s" target=3D"_bla=
+nk"> <img align=3D"center" border=3D"0" src=3D"https://i.hive-cdn.com/uploa=
+d/c_limit,w_1280/v1796239691/unlayer_uploaded_images/102926_RedRocks_ThankY=
+ouEmail_1200x628_fe9tnt" alt=3D"" title=3D"" style=3D"outline: none;text-de=
+coration: none;-ms-interpolation-mode: bicubic;clear: both;display: inline-=
+block !important;border: none;height: auto;float: none;width: 100%;max-widt=
+h: 620px;" width=3D"620" class=3D"v-src-width v-src-max-width"> </a> </td> =
+</tr></tbody></table> </td> </tr> </tbody></table><table style=3D"font-fami=
+ly:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wr=
+ap:break-word;word-break:break-word;padding:10px;font-family:helvetica,sans=
+-serif;" align=3D"left">  <h1 style=3D"margin: 0px; color: #b84405; line-he=
+ight: 140%; text-align: center; word-wrap: break-word; font-size: 22px; fon=
+t-weight: 400;"><span><span style=3D"font-weight: bold">A Word from Our Par=
+tner</span></span></h1>  </td> </tr> </tbody></table><table style=3D"font-f=
+amily:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellsp=
+acing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow=
+-wrap:break-word;word-break:break-word;padding:10px;font-family:helvetica,s=
+ans-serif;" align=3D"left"> <div style=3D"font-size: 14px; line-height: 1.4=
+; text-align: left; word-wrap: break-word;"> <p style=3D"margin: 0px; margi=
+n-block: 0px;"><span>Does a $200 bonus sound like your jam=3F Feel good abo=
+ut your money. Claim your bonus when you open a new No Strings Checking=C2=
+=AE account. Good vibes, human connections =E2=80=94 that=E2=80=99s the cre=
+dit union experience at Wings, an Official Partner of Red Rocks Amphitheatr=
+e. Insured by NCUA.</span></p> </div> </td> </tr> </tbody></table><table st=
+yle=3D"font-family:helvetica,sans-serif;" role=3D"presentation" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td styl=
+e=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-famil=
+y:helvetica,sans-serif;" align=3D"left"> <div align=3D"center">  <a href=3D=
+"https://click.h.redrocksonline.com/f/a/8jfbDA0xyFPLmdukS3SVvA~~/AAJOsRA~/m=
+6aBdQ67zLGFdTRkRsNvkhYB5Rl4thZljuyXSp_yNrQotkx7uxdBN8oIwq5Ot738vtjoAjTu-76i=
+HMIn-4RGpKHO6u7NN6fdIwWKCTsSJmxVROkWeeieMBBJmqTfXoX7OzkXYXnv2fiek-Ah9FtzD5E=
+BlK1nOOZo2LVWv11gBRzQ8-sfJCGJAunF5sCfJQZPIoVznj-fVt5VDMHx833TaRSuXVCYWXe0-G=
+J8JJCOWf5NerdJqzPn_Tgv8bmHtjOxbNDYDlyV2eJS-0-NoV-HwWnfdF2YNHqIKCA34IQer_7Ka=
+Osa6vqtaCv5RWI1wULLsLnAu61KudXxomTj6rUQw7JkSgUjZhSXowx60glYHnB5QKGB6QQNaZap=
+yyyrx6_g" target=3D"_blank" class=3D"v-button" style=3D"box-sizing: border-=
+box;display: inline-block;text-decoration: none;-webkit-text-size-adjust: n=
+one;text-align: center;color: #FFFFFF; background-color: #b84405; border-ra=
+dius: 4px;-webkit-border-radius: 4px; -moz-border-radius: 4px; width:auto; =
+max-width:100%; overflow-wrap: break-word; word-break: break-word; word-wra=
+p:break-word; mso-border-alt: none;font-size: 14px;"> <span style=3D"displa=
+y:block;padding:10px 20px;line-height:120%;"><span><span>LEARN MORE</span><=
+/span></span> </a> </div> </td> </tr> </tbody></table> </div> </div></div> =
+ </div> </div></div><div class=3D"u-row-container" style=3D"padding: 0px;ba=
+ckground-color: #f4f2eb;"> <div class=3D"u-row" style=3D"margin: 0 auto;min=
+-width: 320px;max-width: 640px;overflow-wrap: break-word;word-wrap: break-w=
+ord;word-break: break-word;background-color: transparent;"> <div style=3D"b=
+order-collapse: collapse;display: table;width: 100%;height: 100%;background=
+-color: transparent;">  <div class=3D"u-col u-col-100" style=3D"max-width: =
+320px;min-width: 640px;display: table-cell;vertical-align: top;"> <div styl=
+e=3D"background-color: #ffffff;height: 100%;width: 100% !important;border-r=
+adius: 0px;-webkit-border-radius: 0px; -moz-border-radius: 0px;"> <div styl=
+e=3D"box-sizing: border-box; height: 100%; padding: 0px;border-top: 0px sol=
+id transparent;border-left: 0px solid transparent;border-right: 0px solid t=
+ransparent;border-bottom: 0px solid transparent;border-radius: 0px;-webkit-=
+border-radius: 0px; -moz-border-radius: 0px;"> <table style=3D"font-family:=
+helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap=
+:break-word;word-break:break-word;padding:10px;font-family:helvetica,sans-s=
+erif;" align=3D"left"> <table role=3D"presentation" aria-label=3D"divider" =
+align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"=
+100%" style=3D"border-collapse: collapse;table-layout: fixed;border-spacing=
+: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;-ms-tex=
+t-size-adjust: 100%;-webkit-text-size-adjust: 100%"> <tbody> <tr style=3D"v=
+ertical-align: top"> <td style=3D"word-break: break-word;border-collapse: c=
+ollapse !important;vertical-align: top;border-top: 1px solid #BBBBBB;font-s=
+ize: 0px;line-height: 0px;mso-line-height-rule: exactly;-ms-text-size-adjus=
+t: 100%;-webkit-text-size-adjust: 100%">  </td> </tr> </tbody> </table> </t=
+d> </tr> </tbody></table><table style=3D"font-family:helvetica,sans-serif;"=
+ role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" b=
+order=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:=
+break-word;padding:10px;font-family:helvetica,sans-serif;" align=3D"left"> =
+<table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0"> <tbody><tr> <td style=3D"padding-right: 0px;padding-le=
+ft: 0px;" align=3D"center"> <a href=3D"https://click.h.redrocksonline.com/f=
+/a/Y4EVJWvw6BTp3UWQNF_B7w~~/AAJOsRA~/7xJumJEGpFelXyMrRx0b2S6cGWfKlMICE3rYsi=
+yGEJEpYDTXJn6j2VsRyzID29O87R-DpTWzWK0OMgsRSPAg6TNXwn5nCYFt7cz_e9OSvE7G3PJV0=
+qV0MK0IichVvnPbG7eN-J478n6mH-otW-iLNM4FwECjF34sdh98QSBRyAmHhwsyhcx3B9_-RNag=
+OCWmYFrLAPe22f1mlIQNLIkPMFR491xcRfDusQJ9yr8dD9jZ1aAjg-61lgZDC-xsbxP1dI1b1r8=
+4SZ9ObxlL21gG0u7IKTf8j3Or7BivihhRfu2Ej8piJWU2ZtjGESCQfJgXZuy-NiS0F4C6xr-hpo=
+EUY4CDP23klCmfLcqvJRT9h1CKEQQxUgzuuScFhctBuKbu_Gb53H5BVHGRbHMU-YrOsfkyOeSYJ=
+9hPAE6bhMpzovU~" target=3D"_blank"> <img align=3D"center" border=3D"0" src=
+=3D"https://i.hive-cdn.com/upload/c_limit,w_1280/v1/unlayer_uploaded_images=
+/den_arts_and_venues_email_banner_v1ar1_euqajg" alt=3D"" title=3D"" style=
+=3D"outline: none;text-decoration: none;-ms-interpolation-mode: bicubic;cle=
+ar: both;display: inline-block !important;border: none;height: auto;float: =
+none;width: 100%;max-width: 580px;" width=3D"580" class=3D"v-src-width v-sr=
+c-max-width"> </a> </td> </tr></tbody></table> </td> </tr> </tbody></table>=
+<table style=3D"font-family:helvetica,sans-serif;" role=3D"presentation" ce=
+llpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr>=
+ <td style=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;f=
+ont-family:helvetica,sans-serif;" align=3D"left"> <table role=3D"presentati=
+on" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody=
+><tr> <td style=3D"padding-right: 0px;padding-left: 0px;" align=3D"center">=
+ <a href=3D"https://click.h.redrocksonline.com/f/a/onkEqa2rLWVlthAJ6O53Vw~~=
+/AAJOsRA~/_a9iAgqNlJxyTXYwfhtDvXzaRsOyssqlmDLsVndVHpKeTRSU60rXooIAJxe8yJtR-=
+R2uZ8c8cQSjexyoSbAVKo5n8USQl4gfSWwfs3nB0xDlUH2gv4FoOM9SsWIKma20idAVKnbaies2=
+uyouM-bQC9aXfqClpHPHhycfgnPhLOtGO802OWP_qdscw7f6VCDYAYnSlfxS0fsb7OtuHz4X43_=
+Dp_1aw6inI47yVmGHLZ7vXZLTTIOxPKS3YFTrtFWTeuql5N3UEgrc0rMnYXyXnuBcD8f-45OnMD=
+GI_jjvQyhLUVWUNn7f4SF8h3eDHxhRtrvuWzMA8GX48F2hm_d3Ad65jqr7r7XPSrQfMj4yBIG95=
+rzLa2Nt6fmuON2VXVKe0KLfjVpDTKKTiJYnyDFve_B2QZrjBphpXIL38FUC8Ng~" target=3D"=
+_blank"> <img align=3D"center" border=3D"0" src=3D"https://i.hive-cdn.com/u=
+pload/c_limit,w_1280/v1/unlayer_uploaded_images/BannerAd_KBYG_600x100_er0eq=
+2" alt=3D"" title=3D"" style=3D"outline: none;text-decoration: none;-ms-int=
+erpolation-mode: bicubic;clear: both;display: inline-block !important;borde=
+r: none;height: auto;float: none;width: 100%;max-width: 600px;" width=3D"60=
+0" class=3D"v-src-width v-src-max-width"> </a> </td> </tr></tbody></table> =
+</td> </tr> </tbody></table><table id=3D"u_content_image_14" style=3D"font-=
+family:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D"0" cells=
+pacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=3D"overflo=
+w-wrap:break-word;word-break:break-word;padding:10px;font-family:helvetica,=
+sans-serif;" align=3D"left"> <table role=3D"presentation" width=3D"100%" ce=
+llpadding=3D"0" cellspacing=3D"0" border=3D"0"> <tbody><tr> <td style=3D"pa=
+dding-right: 0px;padding-left: 0px;" align=3D"center"> <a href=3D"https://c=
+lick.h.redrocksonline.com/f/a/zM0dwQS0Gf_m41cDiafigQ~~/AAJOsRA~/mQzfEyHDNvd=
+KaW-d36TPys52B8hmZo_1gOw9GP7w8vMcVKaDnuJm-FmWWwEUTY7dMEp3qY8ytJrAkICbDQMNrc=
+RnAJj7olQdPSZztQiWhcpcTYx6DvoGN47uUX_bu0XQPXdf8PJ8jQ27LVu7lcjZAHI0ifhq8PxAi=
+YIC63aQ2H4fn1rGtb9Fgi6MiJSIL9mO56KBInu25a0dlczKq_r42MTbwxKGNNPgmpoHleVcS087=
+yUD8bka4KRsyca83Zv-dMBq4ShPDEdRSnpaFwDcKj4eXIEAVqToXNAIHNnWWezTfelHGLYHOKta=
+k2eCnif9SLztd3wmbrGx2fFQ2MaZ0GAs9JfBeQ388G9KCngUCxyjCYKNGnWw2yVmbzfadFkpc" =
+target=3D"_blank"> <img align=3D"center" border=3D"0" src=3D"https://i.hive=
+-cdn.com/upload/c_limit,w_1280/v1/unlayer_uploaded_images/RR-logo-2018-nobo=
+rder-fullcolor-light-RGB_rfu4ur=3Fw=3D310px" alt=3D"" title=3D"" style=3D"o=
+utline: none;text-decoration: none;-ms-interpolation-mode: bicubic;clear: b=
+oth;display: inline-block !important;border: none;height: auto;float: none;=
+width: 25%;max-width: 155px;" width=3D"155" class=3D"v-src-width v-src-max-=
+width"> </a> </td> </tr></tbody></table> </td> </tr> </tbody></table> </div=
+> </div></div>  </div> </div></div><div class=3D"u-row-container" style=3D"=
+padding: 0px;background-color: #f4f2eb;"> <div class=3D"u-row" style=3D"mar=
+gin: 0 auto;min-width: 320px;max-width: 640px;overflow-wrap: break-word;wor=
+d-wrap: break-word;word-break: break-word;background-color: transparent;"> =
+<div style=3D"border-collapse: collapse;display: table;width: 100%;height: =
+100%;background-color: transparent;">  <div class=3D"u-col u-col-100" style=
+=3D"max-width: 320px;min-width: 640px;display: table-cell;vertical-align: t=
+op;"> <div style=3D"background-color: #ffffff;height: 100%;width: 100% !imp=
+ortant;border-radius: 0px;-webkit-border-radius: 0px; -moz-border-radius: 0=
+px;"> <div style=3D"box-sizing: border-box; height: 100%; padding: 0px;bord=
+er-top: 0px solid transparent;border-left: 0px solid transparent;border-rig=
+ht: 0px solid transparent;border-bottom: 0px solid transparent;border-radiu=
+s: 0px;-webkit-border-radius: 0px; -moz-border-radius: 0px;"> <table style=
+=3D"font-family:helvetica,sans-serif;" role=3D"presentation" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%" border=3D"0"> <tbody> <tr> <td style=
+=3D"overflow-wrap:break-word;word-break:break-word;padding:10px;font-family=
+:helvetica,sans-serif;" align=3D"left"> <div align=3D"center" style=3D"dire=
+ction: ltr;" aria-label=3D"social"> <div style=3D"display: table; max-width=
+:267px;">   <table role=3D"presentation" aria-label=3D"Instagram icon" bord=
+er=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"32" height=3D"32" sty=
+le=3D"width: 32px !important;height: 32px !important;display: inline-block;=
+border-collapse: collapse;table-layout: fixed;border-spacing: 0;mso-table-l=
+space: 0pt;mso-table-rspace: 0pt;vertical-align: top;margin-right: 15px"> <=
+tbody><tr style=3D"vertical-align: top"><td valign=3D"middle" style=3D"word=
+-break: break-word;border-collapse: collapse !important;vertical-align: top=
+"> <a href=3D"https://click.h.redrocksonline.com/f/a/wS26-eeOR-yej9uRh1WHug=
+~~/AAJOsRA~/NMXzVIIYW34TQ1l4NZRm7hCWfZ-5mMo6AG2QjSZUlW7N0U_4-lk61pmcaLXQ_Ev=
+nh1R94u7HdidwcAIC_hAF2h48yMkf7PirNFo_esFGgoqH1EWxDkoF6uusU8yOS5z8MV_-HTPR6-=
+PQhnvaBbrXOncvCA5KaSVsQACjY893PGm7dc_WIouYJc8Q0k1t5xxJlV09i9ZrfhEnhz1OFIO16=
+fFlVhkM-hOwqCbHUk0XbGYeCmZTeQ4fIr7tlpGKKUwCXx4P4r8ATe3NY6qHwJtPsh_b9PHjIz6k=
+tiRykv6fBJzq4oIcmcQJ8dYogsP3nrZ4GvCOwarEZWogRsyo1QJkN3fu_fY4FYqcu0ksqPXHGxW=
+kqK00CjM8KsXEuFNWJE1AqQVUupEtW5MlXZtQoiavMw~~" title=3D"Instagram" target=
+=3D"_blank"> <img src=3D"https://i.hive-cdn.com/upload/v1780603763/static/i=
+nstagram-round-black.png" alt=3D"Instagram icon" title=3D"Instagram" width=
+=3D"32" style=3D"outline: none;text-decoration: none;-ms-interpolation-mode=
+: bicubic;clear: both;display: block !important;border: none;height: auto;f=
+loat: none;max-width: 32px !important"> </a> </td></tr> </tbody></table>   =
+<table role=3D"presentation" aria-label=3D"X icon" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" width=3D"32" height=3D"32" style=3D"width: 32px !i=
+mportant;height: 32px !important;display: inline-block;border-collapse: col=
+lapse;table-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table=
+-rspace: 0pt;vertical-align: top;margin-right: 15px"> <tbody><tr style=3D"v=
+ertical-align: top"><td valign=3D"middle" style=3D"word-break: break-word;b=
+order-collapse: collapse !important;vertical-align: top"> <a href=3D"https:=
+//click.h.redrocksonline.com/f/a/nSQ414Sz9exg4IIipmDIAw~~/AAJOsRA~/9D9RPVap=
+-vV7ZywDETT2EZ1R2L6tFEtXWLwfhSAJQp2aOOvUQ3Zsa7GE34e5flpffrB2nQjI0OkCK7g1T72=
+YHLTGcNQSKXqxA6E9cr87faYoA8t7n5s7GSSaldOXRLHS9PY83BiwudyGqpZZ4i7frMIW0_SXrz=
+CTeIM9eZW_UTv2cwFjF4gv32VjaH6nbYAo-RFPaF8gEB0b83eAB57nsPtHxQmGDORT0ktnLN0Tb=
+13vi3yrkNqitjy3GzNjZM_Mqy0nV4mA7Ej-nP3oLWJgP7vs5WQbXS5wRirt74FeZBLWvD-imyVd=
+h4MC0XnOjOeM0-0LsNnIF_ay8Y2Ie9jFsyPArRVkMu0uVYxXVUCalkstsp9NcWT-HarFo04wUgo=
+F" title=3D"X" target=3D"_blank"> <img src=3D"https://i.hive-cdn.com/upload=
+/v1780603751/static/x-round-black.png" alt=3D"X icon" title=3D"X" width=3D"=
+32" style=3D"outline: none;text-decoration: none;-ms-interpolation-mode: bi=
+cubic;clear: both;display: block !important;border: none;height: auto;float=
+: none;max-width: 32px !important"> </a> </td></tr> </tbody></table>   <tab=
+le role=3D"presentation" aria-label=3D"Facebook icon" border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0" width=3D"32" height=3D"32" style=3D"width: 32px=
+ !important;height: 32px !important;display: inline-block;border-collapse: =
+collapse;table-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-ta=
+ble-rspace: 0pt;vertical-align: top;margin-right: 15px"> <tbody><tr style=
+=3D"vertical-align: top"><td valign=3D"middle" style=3D"word-break: break-w=
+ord;border-collapse: collapse !important;vertical-align: top"> <a href=3D"h=
+ttps://click.h.redrocksonline.com/f/a/Nm0EPU38-KExX2_7wwlhow~~/AAJOsRA~/001=
+3LyFVCnZQOLeUEUtQWl29EnIWme1tHBZP4Be9GNurZgeINvx-ofyN8iQ7VkPtpupCvBKheGi_i5=
+rEkacCxY8dUl4dTZUa8jWrvV_0ytLhG1b2pqAtHkYStWLBP519sfj38Vl7AWsyvIjXxUOVFVvZM=
+A2Jr75EmeXGqIrRHyp8miW8-B-iwKUZHxPftSm9UlFpWyApoWILkigDQdpgxJfR3mZ2KR1XdefE=
+OEPH_lnIfqiRRKyOqPmfeHSirPcSBTfxTZw5LT7gK6bE7HABin6LWDASGSAfujUYVarsUlKKxpN=
+0iGtJwxIhR4K-Nw5CUcZz_oDWikRDpC2l5Ysa3SaQE2Iczj5s12GKY4iHq1vjssFm02ryF-pUSq=
+hkts2Z2cfEytsViz_Zj9GXqHFF1A~~" title=3D"Facebook" target=3D"_blank"> <img =
+src=3D"https://i.hive-cdn.com/upload/v1780603744/static/facebook-round-blac=
+k.png" alt=3D"Facebook icon" title=3D"Facebook" width=3D"32" style=3D"outli=
+ne: none;text-decoration: none;-ms-interpolation-mode: bicubic;clear: both;=
+display: block !important;border: none;height: auto;float: none;max-width: =
+32px !important"> </a> </td></tr> </tbody></table>   <table role=3D"present=
+ation" aria-label=3D"Youtube icon" border=3D"0" cellspacing=3D"0" cellpaddi=
+ng=3D"0" width=3D"32" height=3D"32" style=3D"width: 32px !important;height:=
+ 32px !important;display: inline-block;border-collapse: collapse;table-layo=
+ut: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;ver=
+tical-align: top;margin-right: 15px"> <tbody><tr style=3D"vertical-align: t=
+op"><td valign=3D"middle" style=3D"word-break: break-word;border-collapse: =
+collapse !important;vertical-align: top"> <a href=3D"https://click.h.redroc=
+ksonline.com/f/a/o6dMCw9CSc0o5fQBpUXKaA~~/AAJOsRA~/ep4mV5op8y1FmToroOBEtTb9=
+PVDioGBqPMgjX_rT2NNrf5CgESX-0Dw9A92JyPN86mqw-FoUowB17O2Cf7pGkIsobZ8u6SFING3=
+xvaNRjW6jufzxdTQ6OwhmrtJou-7C4NlrKwMBymlQ-bZ1NmywH95ShBWNa-tmoeCzHWnfBK2Cni=
+5ce-zttS-ldhRcUhZJGpnFUcq8ueE0ZR0x9pneg-CtZUXF_ZdVCNKeb1eXlTfbcSLdUPD4FJydV=
+hsxPVa5vXJTlBbwGWPKlmIs2XVRT2cKDySJ1FjNokbmTmxripEMECeJNFmJ_G2V7468xgG-PnxL=
+BmVJKtjQGwj1qhgxa9Z1WXFam3gOSMV8AZ8Y0agN4bMUfgGI07QUkpgRMS8krcS2TYtwS7IGE8i=
+QI2rHYw~~" title=3D"Youtube" target=3D"_blank"> <img src=3D"https://i.hive-=
+cdn.com/upload/v1780603781/static/youtube-round-black.png" alt=3D"Youtube i=
+con" title=3D"Youtube" width=3D"32" style=3D"outline: none;text-decoration:=
+ none;-ms-interpolation-mode: bicubic;clear: both;display: block !important=
+;border: none;height: auto;float: none;max-width: 32px !important"> </a> </=
+td></tr> </tbody></table>   <table role=3D"presentation" aria-label=3D"Spot=
+ify icon" border=3D"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"32" hei=
+ght=3D"32" style=3D"width: 32px !important;height: 32px !important;display:=
+ inline-block;border-collapse: collapse;table-layout: fixed;border-spacing:=
+ 0;mso-table-lspace: 0pt;mso-table-rspace: 0pt;vertical-align: top;margin-r=
+ight: 15px"> <tbody><tr style=3D"vertical-align: top"><td valign=3D"middle"=
+ style=3D"word-break: break-word;border-collapse: collapse !important;verti=
+cal-align: top"> <a href=3D"https://click.h.redrocksonline.com/f/a/EfvdCPtx=
+9RngLtWfU6OqZg~~/AAJOsRA~/puBUXWCFrHeBPmBQ-Mdi3VC9UcfxMUpIXoAISVOteDC4r34mF=
+nR0QgoSCKIuubxznnp1_aW60Uu7-Xl877KhcrhiMSbEBEdX4hNt_tif_HEuiQwV34VjWTzlQhtj=
+FN0yZ3qvglKZq52Kr-gialgGOV0mjM6SDNz237L1N17tTutvusRuonWHcisK27yFOJTe3EhmS8M=
+X2Wepj-9W1oGj5DPuW8kA7oQw0ERhoo4LDnCkBzpnpQ2SrQHQS1hzSeVScZ4MvtXHGPGX2YbsDQ=
+kFHhzlAeNqVRAR02Gj3TuQuMj6IHUVYfx89FQWSPLnpfcwZkl-tB5Fq2t6lwRX_BXrq-CHx4N1O=
+NDJKKfPJC54LPHBqaY4Fa4yVNcVYvZFdQzafod_wveOkn6kxO-S32d7WTXQVlWvTp47ntcrbnOj=
+4hDppEG4qPD6u-beg_zj1X64OchyAm_j21BK1pcicZ5a_w~~" title=3D"Spotify" target=
+=3D"_blank"> <img src=3D"https://i.hive-cdn.com/upload/v1780603823/static/s=
+potify-round-black.png" alt=3D"Spotify icon" title=3D"Spotify" width=3D"32"=
+ style=3D"outline: none;text-decoration: none;-ms-interpolation-mode: bicub=
+ic;clear: both;display: block !important;border: none;height: auto;float: n=
+one;max-width: 32px !important"> </a> </td></tr> </tbody></table>   <table =
+role=3D"presentation" aria-label=3D"Tiktok icon" border=3D"0" cellspacing=
+=3D"0" cellpadding=3D"0" width=3D"32" height=3D"32" style=3D"width: 32px !i=
+mportant;height: 32px !important;display: inline-block;border-collapse: col=
+lapse;table-layout: fixed;border-spacing: 0;mso-table-lspace: 0pt;mso-table=
+-rspace: 0pt;vertical-align: top;margin-right: 0px"> <tbody><tr style=3D"ve=
+rtical-align: top"><td valign=3D"middle" style=3D"word-break: break-word;bo=
+rder-collapse: collapse !important;vertical-align: top"> <a href=3D"https:/=
+/click.h.redrocksonline.com/f/a/oa_RdzMELtorNgLoPacKJw~~/AAJOsRA~/eVB5wb3TV=
+hn5GEjOIkqGW16HSydDWd8-0JOpkUiHaoWuklPMRYIcbJAXkp_ursSxtdjhStXkGoZBXqjkfv4C=
+oqte1aA4VU9HCx3LvQxSFnny6FmTCTvtTbTKDEIeu3F9gpR8PrqFRwNaX_HUGQD3haPtGe5SIPM=
+Z1Tq0K74nRZZP7eBo2mZHKdEjuh4fbnaZ0MnjZ0Z9mDVQxS_lYNLAB1X7VZ2uRHTeHiFQiIyyAM=
+YbDjuRaOUGDEygitsKH-Z-PWAjLezf290CzDA1hpJzH9MRKFGuIiShApu-IED2PfzUuQlZ1xJ5D=
+AzwbU2RZceyKIabGOt5I1TKsrUqUKchUKiSSuW2rblM-S8tuf8CEr-zK-ox1uj5TeMV3MUoT0Wl=
+bGSZ2HW56WH2oNs6PH6HtKRFyL7WbUL895FVyPBu9gM~" title=3D"Tiktok" target=3D"_b=
+lank"> <img src=3D"https://i.hive-cdn.com/upload/v1780603840/static/tiktok-=
+round-black.png" alt=3D"Tiktok icon" title=3D"Tiktok" width=3D"32" style=3D=
+"outline: none;text-decoration: none;-ms-interpolation-mode: bicubic;clear:=
+ both;display: block !important;border: none;height: auto;float: none;max-w=
+idth: 32px !important"> </a> </td></tr> </tbody></table>   </div></div> </t=
+d> </tr> </tbody></table> </div> </div></div>  </div> </div></div><div clas=
+s=3D"u-row-container" style=3D"padding: 0px;background-color: #f4f2eb;"> <d=
+iv class=3D"u-row" style=3D"margin: 0 auto;min-width: 320px;max-width: 640p=
+x;overflow-wrap: break-word;word-wrap: break-word;word-break: break-word;ba=
+ckground-color: transparent;"> <div style=3D"border-collapse: collapse;disp=
+lay: table;width: 100%;height: 100%;background-color: transparent;">  <div =
+class=3D"u-col u-col-100" style=3D"max-width: 320px;min-width: 640px;displa=
+y: table-cell;vertical-align: top;"> <div style=3D"background-color: #fffff=
+f;height: 100%;width: 100% !important;border-radius: 0px;-webkit-border-rad=
+ius: 0px; -moz-border-radius: 0px;"> <div style=3D"box-sizing: border-box; =
+height: 100%; padding: 0px;border-top: 0px solid transparent;border-left: 0=
+px solid transparent;border-right: 0px solid transparent;border-bottom: 0px=
+ solid transparent;border-radius: 0px;-webkit-border-radius: 0px; -moz-bord=
+er-radius: 0px;"> <table style=3D"font-family:helvetica,sans-serif;" role=
+=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" border=
+=3D"0"> <tbody> <tr> <td style=3D"overflow-wrap:break-word;word-break:break=
+-word;padding:20px;font-family:helvetica,sans-serif;" align=3D"left"> <tabl=
+e role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+border=3D"0" style=3D"display:table !important;" data-hive-footer-exists=3D=
+"true"> <tbody style=3D"display:table-row-group !important;"> <tr> <td alig=
+n=3D"center"> <div class=3D"text-align:center;"> <p style=3D"color: #000000=
+ !important; font-size: 10px !important; line-height: 16px !important;"> Yo=
+u are receiving this email because you signed up with Red Rocks Amphitheatr=
+e </p> <p style=3D"color: #000000 !important; font-size: 10px !important; l=
+ine-height: 16px !important;"> 1345 Champa Street, Denver, CO 80204 </p> <p=
+ style=3D"color: #000000 !important; font-size: 10px !important; line-heigh=
+t: 16px !important;"> Want to stop receiving messages from Red Rocks Amphit=
+heatre=3F <a href=3D"https://app.hive.co/email/elt/=3Fh_sid=3D818e2ab411-66=
+b4940947c099631289c64b&hash=3D4da418f69045a54&next=3Dhttps%3A%2F%2Fapp.hive=
+.co%2Femail%2Funsubscribe%2Ftour%2F%3Ftour_id%3D128270%26user_id%3D1174424=
+24%26hash%3D776fe2f9fed3fa1%26utm_source%3Dhive%26utm_medium%3Demail%26utm_=
+campaign%3Dhive_email_id_723193_new-shows-261202" style=3D"color: #000000 !=
+important; " >Unsubscribe</a> </p> </div> </td> </tr> </tbody></table> </td=
+> </tr> </tbody></table> </div> </div></div>  </div> </div></div>  </td> </=
+tr> </tbody> </table>  =0D=0A<img border=3D"0" width=3D"1" height=3D"1" alt=
+=3D"" src=3D"https://click.h.redrocksonline.com/q/BXh9BmhU1D28_Q1PZYrryQ~~/=
+AAJOsRA~/WfMzxgkdTA7jI9Xh5X7IRYI-jQJxGUlCf2eGOEb2g13uHLPcClfIxiIXq_yOFBj-Cl=
+xfEvqza2-cEmd5sG69fw~~">=0D=0A</body></html>
+--_----OaL3OTF1UoK2CLOsEIqgvQ===_92/8A-28206-575801B6--
+

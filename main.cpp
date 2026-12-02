@@ -56,21 +56,30 @@ public:
 };
 
 
-void traverseTree(GMimeObject *obj, int depth = 0) {
-	if (!obj) {
+void traverseTree(GMimeMessage *msg) {
+	if (!msg) {
 		return;
 	}
 
 	PartIterPtr iter {
-		g_mime_part_iter_new(obj)
+		g_mime_part_iter_new(GMIME_OBJECT(msg))
 	};
 
+	int depth = 1;
+
 	if (!iter) {
-		throw("Could not init iterator");
+		throw std::runtime_error("Could not initialize MIME part iterator");
 	}
 
 	while (g_mime_part_iter_is_valid(iter.get())) {
-		
+		std::cout << "Depth: " << depth << "  Part:\n" 
+		<< g_mime_part_iter_get_path(iter.get()) << "\n\n\n";
+
+		if(!g_mime_part_iter_next(iter.get())) {
+			break;
+		}
+
+		depth += 1;
 	}
 }
 
@@ -81,21 +90,21 @@ void importEmail(const std::string file_path) {
 		g_mime_stream_file_open(file_path.c_str(), "r", nullptr)
 	};
 	if (!stream) {
-		throw("Failed to create stream");
+		throw std::runtime_error("Failed to open message file: " + file_path);
 	}
 
 	GObjectPtr<GMimeParser> parser {
 		g_mime_parser_new_with_stream(stream.get())
 	};
 	if (!parser){
-		throw("Failed to create parser");
+		throw std::runtime_error("Failed to create GMime parser");
 	}
 
 	GObjectPtr<GMimeMessage> message {
 		g_mime_parser_construct_message(parser.get(), nullptr)
 	};
 	if (!message) {
-		throw("Failed to parse message");
+		throw std::runtime_error("Failed to parse message from file: " + file_path);
 	}
 
 	const char *subject = g_mime_message_get_subject(message.get());
@@ -132,23 +141,29 @@ void importEmail(const std::string file_path) {
 		std::cout << "Addresses: <none>" << "\n----------------\n";
 	}
 
-	GMimeObject *body = g_mime_message_get_mime_part(message.get());
-	if (body) {
-		GCharPtr str{
-			g_mime_object_to_string(body, nullptr)
-		};
-		if (str) {
-			std::cout << "Body: " << str.get() << "\n----------------\n";
-		}
-	}
+	// GMimeObject *body = g_mime_message_get_mime_part(message.get());
+	// if (body) {
+	// 	GCharPtr str{
+	// 		g_mime_object_to_string(body, nullptr)
+	// 	};
+	// 	if (str) {
+	// 		std::cout << "Body: " << str.get() << "\n----------------\n";
+	// 	}
+	// }
+
+	traverseTree(message.get());
 }
 
 
 int main() {
-	GMimeRuntime runtime;
-	
-	importEmail("INBOX_9615.eml");
+	try {
+		GMimeRuntime runtime;
 
-	return 0;
+		importEmail("INBOX_9875.eml");
+		return 0;
+	} catch (const std::exception &ex) {
+		std::cerr << "Error: " << ex.what() << '\n';
+		return 1;
+	}
 }
  
